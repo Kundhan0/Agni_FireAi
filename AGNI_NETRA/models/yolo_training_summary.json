@@ -1,0 +1,51 @@
+[
+  {
+    "model_name": "yolo_fire_smoke",
+    "weights": "/home/kundhan/Documents/data_FirePrediction/camera/models/yolo_fire_smoke/weights/best.pt",
+    "epochs": 20,
+    "imgsz": 640,
+    "test_mAP50": 0.1006,
+    "test_mAP50_95": 0.0441,
+    "test_precision": 0.1979,
+    "test_recall": 0.2191,
+    "per_class_ap50": {
+      "fire": 0.0855,
+      "smoke": 0.1157
+    }
+  },
+  {
+    "model_name": "yolo_ppe",
+    "weights": "/home/kundhan/Documents/data_FirePrediction/camera/models/yolo_ppe/weights/best.pt",
+    "epochs": 30,
+    "imgsz": 640,
+    "test_mAP50": 0.3576,
+    "test_mAP50_95": 0.1817,
+    "test_precision": 0.5947,
+    "test_recall": 0.361,
+    "per_class_ap50": {
+      "boots": 0.2476,
+      "gloves": 0.0534,
+      "hardhat": 0.8146,
+      "no_boots": 0.001,
+      "no_gloves": 0.161,
+      "no_hardhat": 0.1358,
+      "no_vest": 0.5086,
+      "person": 0.8539,
+      "vest": 0.442
+    }
+  },
+  {
+    "model_name": "yolo_industrial_objects",
+    "weights": "/home/kundhan/Documents/data_FirePrediction/camera/models/yolo_industrial_objects/weights/best.pt",
+    "epochs": 30,
+    "imgsz": 640,
+    "test_mAP50": 0.7147,
+    "test_mAP50_95": 0.4221,
+    "test_precision": 0.7297,
+    "test_recall": 0.703,
+    "per_class_ap50": {
+      "forklift": 0.8228,
+      "person": 0.6066
+    }
+  }
+]

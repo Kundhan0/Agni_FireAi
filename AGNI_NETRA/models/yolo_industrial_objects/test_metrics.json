@@ -1,0 +1,14 @@
+{
+  "model_name": "yolo_industrial_objects",
+  "weights": "/home/kundhan/Documents/data_FirePrediction/camera/models/yolo_industrial_objects/weights/best.pt",
+  "epochs": 30,
+  "imgsz": 640,
+  "test_mAP50": 0.7147,
+  "test_mAP50_95": 0.4221,
+  "test_precision": 0.7297,
+  "test_recall": 0.703,
+  "per_class_ap50": {
+    "forklift": 0.8228,
+    "person": 0.6066
+  }
+}

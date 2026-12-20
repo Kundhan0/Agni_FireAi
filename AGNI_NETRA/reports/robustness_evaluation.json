@@ -1,0 +1,41 @@
+{
+  "positive_sample": "test-00000-of-00003_00996.jpg",
+  "negative_sample": "cam09_weld_020.jpg",
+  "scenarios": [
+    {
+      "scenario": "clean_positive",
+      "safety_state": "NORMAL",
+      "health": "HEALTHY"
+    },
+    {
+      "scenario": "low_light_positive_0.25x",
+      "safety_state": "NORMAL",
+      "health": "DEGRADED"
+    },
+    {
+      "scenario": "gaussian_blur_positive",
+      "safety_state": "NORMAL",
+      "health": "HEALTHY"
+    },
+    {
+      "scenario": "clean_negative",
+      "safety_state": "NORMAL",
+      "health": "HEALTHY"
+    },
+    {
+      "scenario": "blank_black_frame",
+      "safety_state": "CRITICAL_DEGRADED",
+      "health": "CRITICAL_DEGRADED"
+    },
+    {
+      "scenario": "frozen_stream_5_identical",
+      "safety_state": "CRITICAL_DEGRADED",
+      "health": "CRITICAL_DEGRADED"
+    },
+    {
+      "scenario": "disconnected_camera",
+      "safety_state": "CRITICAL_DEGRADED",
+      "health": "CRITICAL_DEGRADED"
+    }
+  ]
+}

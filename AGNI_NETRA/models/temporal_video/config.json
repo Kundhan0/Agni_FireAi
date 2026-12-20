@@ -1,0 +1,6 @@
+{
+  "model_id": "agni_netra_temporal_video",
+  "source_model": "temporal_video_gru",
+  "dataset": "CAM01_firesense_videos (49 unique videos, video-disjoint splits)",
+  "scope": "Post-ignition fire/smoke vs negative/nuisance sequence classification (NOT pre-ignition)."
+}

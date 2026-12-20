@@ -1,0 +1,75 @@
+{
+  "pipeline_A": {
+    "n_test": 5568,
+    "pos_test": 1589,
+    "precision": 0.325,
+    "recall": 0.6646,
+    "f1": 0.4365,
+    "pr_auc": 0.5655,
+    "roc_auc": 0.651,
+    "fpr": 0.5511,
+    "false_positives": 2193,
+    "false_alarms_per_hour": 1417.89,
+    "brier_score": 0.1948,
+    "f1_ci95": [
+      0.4187,
+      0.4516
+    ],
+    "pr_auc_ci95": [
+      0.5454,
+      0.5911
+    ]
+  },
+  "pipeline_B": {
+    "n_test": 1401,
+    "pos_test": 767,
+    "precision": 0.8939,
+    "recall": 0.3625,
+    "f1": 0.5158,
+    "pr_auc": 0.8712,
+    "roc_auc": 0.851,
+    "fpr": 0.0521,
+    "false_positives": 33,
+    "false_alarms_per_hour": 4.01,
+    "brier_score": 0.2132,
+    "f1_ci95": [
+      0.4835,
+      0.5547
+    ],
+    "pr_auc_ci95": [
+      0.8466,
+      0.8913
+    ]
+  },
+  "pipeline_C": {
+    "n_test": 2380,
+    "pos_test": 1735,
+    "precision": 0.9549,
+    "recall": 1.0,
+    "f1": 0.9769,
+    "pr_auc": 0.9994,
+    "roc_auc": 0.9992,
+    "fpr": 0.1271,
+    "false_positives": 82,
+    "false_alarms_per_hour": 1240.34,
+    "brier_score": 0.0267,
+    "f1_ci95": [
+      0.9719,
+      0.982
+    ],
+    "pr_auc_ci95": [
+      0.9981,
+      1.0
+    ]
+  },
+  "pipeline_D": {
+    "pipeline": "D_preignition_risk_research",
+    "dataset": "DS01_industrial_hall_fire (Outgasing/Short_Circuit vs Background)",
+    "n_train": 217262,
+    "n_train_pos": 9964,
+    "n_test": 1347,
+    "n_test_pos": 1347,
+    "test_recall_only_note": "DS01 test split has 0 normal rows (only unseen fire experiments), so FPR/PR-AUC cannot be measured on test alone.",
+    "test_preignition_recall": 0.2561
+  }
+}

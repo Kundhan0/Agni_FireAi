@@ -1,0 +1,13 @@
+{
+  "pipeline": "C_electrical_equipment_fault",
+  "dataset": "DS15_pmsm_inverter_fault",
+  "feature_version": "v1_4_electrical_thermal",
+  "features": [
+    "temperature",
+    "current",
+    "voltage",
+    "power"
+  ],
+  "algorithm": "RandomForestClassifier",
+  "split_method": "experiment_disjoint_plus_contiguous_F0"
+}

@@ -1,0 +1,130 @@
+{
+  "CAM01_firesense_pos": {
+    "source": "CAM01_firesense_pos",
+    "videos_evaluated": 4,
+    "videos_with_fire_detection": 2,
+    "videos_with_smoke_detection": 2,
+    "details": [
+      {
+        "video": "posVideo1.868.avi",
+        "duration_s": 29.3,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 2,
+        "confirmed_events": 2
+      },
+      {
+        "video": "posVideo10.869.avi",
+        "duration_s": 7.84,
+        "sampled_frames": 20,
+        "fire_frames": 4,
+        "smoke_frames": 9,
+        "confirmed_events": 3
+      },
+      {
+        "video": "posVideo11.870.avi",
+        "duration_s": 11.87,
+        "sampled_frames": 6,
+        "fire_frames": 5,
+        "smoke_frames": 0,
+        "confirmed_events": 1
+      },
+      {
+        "video": "posVideo2.871.avi",
+        "duration_s": 17.02,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      }
+    ]
+  },
+  "CAM13_nist_battery": {
+    "source": "CAM13_nist_battery",
+    "videos_evaluated": 3,
+    "videos_with_fire_detection": 1,
+    "videos_with_smoke_detection": 0,
+    "details": [
+      {
+        "video": "1738699223.mp4",
+        "duration_s": 18.67,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      },
+      {
+        "video": "1739903748.mp4",
+        "duration_s": 19.03,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      },
+      {
+        "video": "1740073860.mp4",
+        "duration_s": 19.9,
+        "sampled_frames": 13,
+        "fire_frames": 7,
+        "smoke_frames": 0,
+        "confirmed_events": 2
+      }
+    ]
+  },
+  "CAM14_nist_combustion": {
+    "source": "CAM14_nist_combustion",
+    "videos_evaluated": 3,
+    "videos_with_fire_detection": 0,
+    "videos_with_smoke_detection": 0,
+    "details": [
+      {
+        "video": "1534262669.mp4",
+        "duration_s": 6.9,
+        "sampled_frames": 7,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      },
+      {
+        "video": "1534427587.mp4",
+        "duration_s": 10.83,
+        "sampled_frames": 11,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      },
+      {
+        "video": "1534947077.mp4",
+        "duration_s": 7.1,
+        "sampled_frames": 7,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      }
+    ]
+  },
+  "CAM15_li_ion_propagation": {
+    "source": "CAM15_li_ion_propagation",
+    "videos_evaluated": 2,
+    "videos_with_fire_detection": 0,
+    "videos_with_smoke_detection": 0,
+    "details": [
+      {
+        "video": "Video 2.mp4",
+        "duration_s": 3600.0,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      },
+      {
+        "video": "Video 4.mp4",
+        "duration_s": 3603.61,
+        "sampled_frames": 20,
+        "fire_frames": 0,
+        "smoke_frames": 0,
+        "confirmed_events": 0
+      }
+    ]
+  }
+}

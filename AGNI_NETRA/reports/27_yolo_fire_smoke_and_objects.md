@@ -1,0 +1,13 @@
+# Suraksha Phase 10 — YOLO Object Detection Report (Tasks 2 & 3)
+
+## 1. Trained YOLO11n Models (RTX 5070 Ti GPU, Unseen Test Evaluations)
+| model_name              | weights                                                                                           |   epochs |   imgsz |   test_mAP50 |   test_mAP50_95 |   test_precision |   test_recall | per_class_ap50                                                                                                                                                          |
+|:------------------------|:--------------------------------------------------------------------------------------------------|---------:|--------:|-------------:|----------------:|-----------------:|--------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| yolo_fire_smoke         | /home/kundhan/Documents/data_FirePrediction/camera/models/yolo_fire_smoke/weights/best.pt         |       20 |     640 |       0.1006 |          0.0441 |           0.1979 |        0.2191 | {'fire': 0.0855, 'smoke': 0.1157}                                                                                                                                       |
+| yolo_ppe                | /home/kundhan/Documents/data_FirePrediction/camera/models/yolo_ppe/weights/best.pt                |       30 |     640 |       0.3576 |          0.1817 |           0.5947 |        0.361  | {'boots': 0.2476, 'gloves': 0.0534, 'hardhat': 0.8146, 'no_boots': 0.001, 'no_gloves': 0.161, 'no_hardhat': 0.1358, 'no_vest': 0.5086, 'person': 0.8539, 'vest': 0.442} |
+| yolo_industrial_objects | /home/kundhan/Documents/data_FirePrediction/camera/models/yolo_industrial_objects/weights/best.pt |       30 |     640 |       0.7147 |          0.4221 |           0.7297 |        0.703  | {'forklift': 0.8228, 'person': 0.6066}                                                                                                                                  |
+
+## 2. Scientific Notes
+- **`yolo_fire_smoke` (`mAP50 = 0.1006`):** Trained on 2 `badsaarow/d-fire` Parquet shards (`3,190` train images with `1,642` fire & `2,575` smoke boxes) tested against `1,436` unseen `AoF` surveillance images. Low `mAP50` reflects domain shift + partial shard coverage; requires full 21k D-Fire corpus before pilot use.
+- **`yolo_ppe` (`mAP50 = 0.3576`):** Strong on `person` (`AP50 = 0.8539`) and `hardhat` (`AP50 = 0.8146`); weak on small objects (`gloves = 0.0534`, `no_boots = 0.001`) due to `200`-image dataset size.
+- **`yolo_industrial_objects` (`mAP50 = 0.7147`):** `forklift AP50 = 0.8228`, `person AP50 = 0.6066`.

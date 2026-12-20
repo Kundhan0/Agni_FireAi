@@ -1,0 +1,116 @@
+{
+  "yolo_box_comparison": [
+    {
+      "model_name": "yolo_fire_smoke_v2_n",
+      "base_weights": "yolo11n.pt",
+      "data_yaml": "/home/kundhan/Documents/data_FirePrediction/camera/training_data/yolo_fire_smoke_full/data.yaml",
+      "epochs": 15,
+      "val_mAP50": 0.7246,
+      "val_mAP50_95": 0.4162,
+      "test_mAP50": 0.7198,
+      "test_mAP50_95": 0.4027,
+      "test_precision": 0.7161,
+      "test_recall": 0.6619,
+      "per_class_test_ap50": {
+        "fire": 0.6657,
+        "smoke": 0.7739
+      }
+    },
+    {
+      "model_name": "yolo_fire_smoke_v2",
+      "base_weights": "yolo11s.pt",
+      "data_yaml": "/home/kundhan/Documents/data_FirePrediction/camera/training_data/yolo_fire_smoke_full/data.yaml",
+      "epochs": 15,
+      "val_mAP50": 0.7337,
+      "val_mAP50_95": 0.4191,
+      "test_mAP50": 0.7277,
+      "test_mAP50_95": 0.409,
+      "test_precision": 0.729,
+      "test_recall": 0.6622,
+      "per_class_test_ap50": {
+        "fire": 0.6777,
+        "smoke": 0.7777
+      }
+    },
+    {
+      "model_name": "yolo_fire_only",
+      "base_weights": "yolo11s.pt",
+      "data_yaml": "/home/kundhan/Documents/data_FirePrediction/camera/training_data/yolo_fire_only/data.yaml",
+      "epochs": 15,
+      "val_mAP50": 0.622,
+      "val_mAP50_95": 0.3214,
+      "test_mAP50": 0.6247,
+      "test_mAP50_95": 0.3206,
+      "test_precision": 0.6306,
+      "test_recall": 0.5795,
+      "per_class_test_ap50": {
+        "fire": 0.6247
+      }
+    },
+    {
+      "model_name": "yolo_smoke_only",
+      "base_weights": "yolo11s.pt",
+      "data_yaml": "/home/kundhan/Documents/data_FirePrediction/camera/training_data/yolo_smoke_only/data.yaml",
+      "epochs": 15,
+      "val_mAP50": 0.7663,
+      "val_mAP50_95": 0.4659,
+      "test_mAP50": 0.7562,
+      "test_mAP50_95": 0.4439,
+      "test_precision": 0.7861,
+      "test_recall": 0.6763,
+      "per_class_test_ap50": {
+        "smoke": 0.7562
+      }
+    }
+  ],
+  "yolo_image_level_test": [
+    {
+      "model": "yolo_fire_smoke_v2",
+      "val_selected_threshold": 0.2,
+      "test_samples": 1000,
+      "test_positives": 496,
+      "test_negatives": 504,
+      "image_precision": 0.9722,
+      "image_recall": 0.9153,
+      "image_f1": 0.9429,
+      "image_pr_auc": 0.9845,
+      "image_fpr": 0.0258,
+      "tp": 454,
+      "fp": 13,
+      "fn": 42,
+      "tn": 491
+    },
+    {
+      "model": "yolo_fire_only",
+      "val_selected_threshold": 0.15,
+      "test_samples": 1000,
+      "test_positives": 257,
+      "test_negatives": 743,
+      "image_precision": 0.9528,
+      "image_recall": 0.9416,
+      "image_f1": 0.9472,
+      "image_pr_auc": 0.9708,
+      "image_fpr": 0.0162,
+      "tp": 242,
+      "fp": 12,
+      "fn": 15,
+      "tn": 731
+    },
+    {
+      "model": "yolo_smoke_only",
+      "val_selected_threshold": 0.15,
+      "test_samples": 1000,
+      "test_positives": 442,
+      "test_negatives": 558,
+      "image_precision": 0.8884,
+      "image_recall": 0.9186,
+      "image_f1": 0.9032,
+      "image_pr_auc": 0.9523,
+      "image_fpr": 0.0914,
+      "tp": 406,
+      "fp": 51,
+      "fn": 36,
+      "tn": 507
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "pipeline": "A_industrial_anomaly_detection",
+  "dataset": "DS14_skab_industrial_anomaly",
+  "feature_version": "v1_6_physical_sensors",
+  "features": [
+    "temperature",
+    "current",
+    "voltage",
+    "power",
+    "vibration",
+    "pressure"
+  ],
+  "algorithm": "IsolationForest(n_estimators=150) + 10s_rolling_mean",
+  "split_method": "experiment_disjoint"
+}

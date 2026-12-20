@@ -1,0 +1,174 @@
+{
+  "health": {
+    "status_code": 200,
+    "body": {
+      "status": "healthy",
+      "loaded_models": [
+        "pipeline_A_anomaly_ds14",
+        "pipeline_B_chemical_fire_ds05",
+        "pipeline_C_electrical_fault_ds15",
+        "pipeline_D_preignition_research_ds01"
+      ],
+      "failed_models": {}
+    }
+  },
+  "models": {
+    "status_code": 200,
+    "count": 4
+  },
+  "model_b_status": {
+    "status_code": 200,
+    "body": {
+      "model_id": "pipeline_B_chemical_fire_ds05",
+      "model_version": "1.0.0",
+      "status": "loaded"
+    }
+  },
+  "predict_c_nominal": {
+    "status_code": 200,
+    "body": {
+      "prediction": {
+        "model_id": "pipeline_C_electrical_fault_ds15",
+        "model_version": "1.0.0",
+        "timestamp": "2026-12-18T12:00:00Z",
+        "experiment_id": "test_rig_01",
+        "sensor_id": "ntc_01",
+        "prediction": "UNKNOWN / UNCLASSIFIED",
+        "confidence": 0.0,
+        "risk_level": "UNKNOWN",
+        "input_quality": "DEGRADED",
+        "missing_sensor_count": 0,
+        "out_of_distribution_flag": true,
+        "explanation": "Abstained due to DEGRADED: ood:current=500.000_outside_[-1.35,0.47]",
+        "limitations": "Electrical fault detector ONLY (not fire prediction); trained on 10 rad/s PMSM inverter bench."
+      },
+      "safety_directive": {
+        "timestamp": "2026-12-18T18:02:21.930653+00:00",
+        "experiment_id": "test_rig_01",
+        "sensor_id": "ntc_01",
+        "priority_level": 4,
+        "directive": "SENSOR_FAULT_OR_UNKNOWN_EVENT_CHECK_HARDWARE",
+        "human_escalation_required": true,
+        "certified_system_bypass": false,
+        "actuation_permitted": false,
+        "audit_reason": "Input CRITICAL_DEGRADED or out-of-distribution; AI abstained."
+      },
+      "timestamp_warnings": []
+    }
+  },
+  "predict_b_ood_degraded": {
+    "status_code": 200,
+    "body": {
+      "prediction": {
+        "model_id": "pipeline_B_chemical_fire_ds05",
+        "model_version": "1.0.0",
+        "timestamp": "2026-12-18T12:00:05Z",
+        "experiment_id": "live_session",
+        "sensor_id": "sensor_01",
+        "prediction": "UNKNOWN / UNCLASSIFIED",
+        "confidence": 0.0,
+        "risk_level": "UNKNOWN",
+        "input_quality": "CRITICAL_DEGRADED",
+        "missing_sensor_count": 2,
+        "out_of_distribution_flag": true,
+        "explanation": "Abstained due to CRITICAL_DEGRADED: ood:co=999.000_outside_[-2.23,17.69], missing_or_invalid:co2, missing_or_invalid:voc",
+        "limitations": "DS05 trained on conditioned MOX/NDIR/PID sensor voltages, not calibrated ppm."
+      },
+      "safety_directive": {
+        "timestamp": "2026-12-18T18:02:21.933740+00:00",
+        "experiment_id": "live_session",
+        "sensor_id": "sensor_01",
+        "priority_level": 4,
+        "directive": "SENSOR_FAULT_OR_UNKNOWN_EVENT_CHECK_HARDWARE",
+        "human_escalation_required": true,
+        "certified_system_bypass": false,
+        "actuation_permitted": false,
+        "audit_reason": "Input CRITICAL_DEGRADED or out-of-distribution; AI abstained."
+      },
+      "timestamp_warnings": []
+    }
+  },
+  "predict_certified_bypass": {
+    "status_code": 200,
+    "body": {
+      "prediction": {
+        "model_id": "pipeline_C_electrical_fault_ds15",
+        "model_version": "1.0.0",
+        "timestamp": "2026-12-18T12:00:10Z",
+        "experiment_id": "live_session",
+        "sensor_id": "sensor_01",
+        "prediction": "UNKNOWN / UNCLASSIFIED",
+        "confidence": 0.0,
+        "risk_level": "UNKNOWN",
+        "input_quality": "DEGRADED",
+        "missing_sensor_count": 0,
+        "out_of_distribution_flag": true,
+        "explanation": "Abstained due to DEGRADED: ood:current=500.000_outside_[-1.35,0.47]",
+        "limitations": "Electrical fault detector ONLY (not fire prediction); trained on 10 rad/s PMSM inverter bench."
+      },
+      "safety_directive": {
+        "timestamp": "2026-12-18T18:02:21.937173+00:00",
+        "experiment_id": "live_session",
+        "sensor_id": "sensor_01",
+        "priority_level": 1,
+        "directive": "CERTIFIED_FIRE_ALARM_ACTIVE_EVACUATE",
+        "human_escalation_required": true,
+        "certified_system_bypass": true,
+        "actuation_permitted": false,
+        "audit_reason": "Certified physical fire alarm active; AI inference bypassed without delay."
+      },
+      "timestamp_warnings": []
+    }
+  },
+  "batch_timestamp_gap": {
+    "status_code": 200,
+    "body": {
+      "predictions": [
+        {
+          "model_id": "pipeline_B_chemical_fire_ds05",
+          "model_version": "1.0.0",
+          "timestamp": "2026-12-18T12:00:45Z",
+          "experiment_id": "live_session",
+          "sensor_id": "sensor_01",
+          "prediction": "FIRE",
+          "confidence": 0.9864,
+          "risk_level": "HIGH",
+          "input_quality": "GOOD",
+          "missing_sensor_count": 0,
+          "out_of_distribution_flag": false,
+          "explanation": "P(fire)=0.9864 vs val_thr=0.850 over 2-step window",
+          "limitations": "Trained on DS05 smoldering fires vs chemical/steam nuisances; CO/CO2 are conditioned voltages."
+        }
+      ],
+      "safety_directive": {
+        "timestamp": "2026-12-18T18:02:21.944107+00:00",
+        "experiment_id": "live_session",
+        "sensor_id": "sensor_01",
+        "priority_level": 2,
+        "directive": "AI_FIRE_RISK_HIGH_HUMAN_VERIFICATION",
+        "human_escalation_required": true,
+        "certified_system_bypass": false,
+        "actuation_permitted": false,
+        "audit_reason": "Pipeline B FIRE (conf=0.9864); escalate to operator for visual/physical verification."
+      },
+      "timestamp_warnings": [
+        "timestamp_gap_detected_max_45.0s"
+      ]
+    }
+  },
+  "unavailable_model_503": {
+    "status_code": 503,
+    "body": {
+      "detail": "Model 'nonexistent_model' unavailable; cannot classify as safe."
+    }
+  },
+  "metrics": {
+    "status_code": 200,
+    "body": {
+      "total_requests": 5,
+      "total_predictions": 4,
+      "unknown_or_degraded_count": 3,
+      "model_errors": 1
+    }
+  }
+}

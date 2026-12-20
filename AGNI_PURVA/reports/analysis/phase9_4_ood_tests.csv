@@ -1,0 +1,4 @@
+test_case,pipeline,prediction,ood_flag,input_quality
+DS01_Welding_ppm_into_DS05_Voltage_FireModel,Pipeline_B,UNKNOWN / UNCLASSIFIED,True,DEGRADED
+Extreme_OOD_Gas_Spike,Pipeline_B,UNKNOWN / UNCLASSIFIED,True,DEGRADED
+High_Voltage_Grid_Surge_into_PMSM,Pipeline_C,UNKNOWN / UNCLASSIFIED,True,DEGRADED

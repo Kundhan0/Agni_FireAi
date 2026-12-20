@@ -1,0 +1,14 @@
+# AGNI-NETRA Smoke Detection Configuration
+model_id: agni_netra_smoke_yolo
+architecture: yolo11s
+pretrained_source: Ultralytics YOLO11s COCO pretrained weights (yolo11s.pt)
+classes:
+  0: smoke
+imgsz: 640
+epochs: 20
+batch: 32
+seed: 42
+val_threshold: 0.30
+hard_negatives:
+  - CAM01_negative_clouds_and_steam
+  - D-Fire_negative_backgrounds

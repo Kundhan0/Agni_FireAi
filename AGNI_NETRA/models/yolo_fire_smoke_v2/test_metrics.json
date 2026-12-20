@@ -1,0 +1,16 @@
+{
+  "model_name": "yolo_fire_smoke_v2",
+  "base_weights": "yolo11s.pt",
+  "data_yaml": "/home/kundhan/Documents/data_FirePrediction/camera/training_data/yolo_fire_smoke_full/data.yaml",
+  "epochs": 15,
+  "val_mAP50": 0.7337,
+  "val_mAP50_95": 0.4191,
+  "test_mAP50": 0.7277,
+  "test_mAP50_95": 0.409,
+  "test_precision": 0.729,
+  "test_recall": 0.6622,
+  "per_class_test_ap50": {
+    "fire": 0.6777,
+    "smoke": 0.7777
+  }
+}

@@ -1,0 +1,1583 @@
+{
+  "DS01": {
+    "rows": 248502,
+    "cols": [
+      "Date",
+      "Sensor_ID",
+      "CO2_Room",
+      "scenario_label",
+      "progress_label",
+      "experiment_number",
+      "H2_Room",
+      "PM05_Room",
+      "PM100_Room",
+      "PM10_Room",
+      "PM25_Room",
+      "PM40_Room",
+      "PM_Room_Typical_Size",
+      "PM_Total_Room",
+      "VOC_Room_RAW",
+      "Valid_Experiment",
+      "fire",
+      "nuisance",
+      "Temperature_Room",
+      "Humidity_Room",
+      "CO_Room",
+      "anomaly_label",
+      "anomaly_scenario"
+    ],
+    "scenario_label": {
+      "Background": 207937,
+      "Wood": 13309,
+      "Candles": 6652,
+      "Lunts": 5481,
+      "Green_Waste": 2807,
+      "Ethanol": 2661,
+      "Deodorant": 2104,
+      "Cable": 2079,
+      "Exhaust": 2042,
+      "CO": 1363,
+      "Smoke": 1261,
+      "Welding": 540,
+      "Abrasive_Cutting": 266
+    },
+    "anomaly_label": {
+      "0.0": 207298,
+      "1.0": 41204
+    },
+    "fire_label": null,
+    "progress_label": {
+      "Outgasing": 168867,
+      "Smoldering": 61264,
+      "Ignition": 7931,
+      "Flaming": 5127,
+      "Short_Cicuit": 3346,
+      "nan": 1790,
+      "Swirling": 177
+    },
+    "sensors": {
+      "sensornode0012": 27622,
+      "sensornode0015": 27622,
+      "sensornode0013": 27622,
+      "sensornode0007": 27613,
+      "sensornode0006": 27612,
+      "sensornode0008": 27604,
+      "sensornode0009": 27603,
+      "sensornode0010": 27602,
+      "sensornode0011": 27602
+    },
+    "date_range": [
+      "2023-07-10 09:30:27+02:00",
+      "2023-07-13 14:43:12+02:00"
+    ],
+    "missing_by_col": {
+      "Date": 0.0,
+      "Sensor_ID": 0.0,
+      "CO2_Room": 0.0,
+      "scenario_label": 0.0,
+      "progress_label": 0.0072,
+      "experiment_number": 0.0,
+      "H2_Room": 0.0,
+      "PM05_Room": 0.0,
+      "PM100_Room": 0.0,
+      "PM10_Room": 0.0,
+      "PM25_Room": 0.0,
+      "PM40_Room": 0.0,
+      "PM_Room_Typical_Size": 0.0,
+      "PM_Total_Room": 0.0,
+      "VOC_Room_RAW": 0.0,
+      "Valid_Experiment": 0.0,
+      "fire": 0.0,
+      "nuisance": 0.0,
+      "Temperature_Room": 0.0,
+      "Humidity_Room": 0.0,
+      "CO_Room": 0.0,
+      "anomaly_label": 0.0,
+      "anomaly_scenario": 0.8368
+    }
+  },
+  "DS02": {
+    "Indoor Fire Dataset with Distributed Multi-Sensor Nodes.csv": {
+      "rows": 305304,
+      "cols": [
+        "Date",
+        "Sensor_ID",
+        "CO2_Room",
+        "CO_Room",
+        "H2_Room",
+        "Humidity_Room",
+        "PM05_Room",
+        "PM100_Room",
+        "PM10_Room",
+        "PM25_Room",
+        "PM40_Room",
+        "PM_Room_Typical_Size",
+        "PM_Total_Room",
+        "Temperature_Room",
+        "UV_Room",
+        "VOC_Room_RAW",
+        "scenario_label",
+        "anomaly_label",
+        "ternary_label"
+      ],
+      "missing_total_pct": 0.0,
+      "scenario_label": {
+        "Background": 253327,
+        "Cable": 10658,
+        "Lunts": 9605,
+        "Wood": 9213,
+        "Ethanol": 9076,
+        "Candles": 8672,
+        "Deodorant": 3170,
+        "Hairspray": 1583
+      },
+      "anomaly_label": {
+        "Normal": 253327,
+        "Anomaly": 51977
+      },
+      "ternary_label": {
+        "Background": 253327,
+        "Fire": 38148,
+        "Nuisance": 13829
+      },
+      "Sensor_ID": {
+        "Sensorknoten0010": 33949,
+        "Sensorknoten0013": 33948,
+        "Sensorknoten0011": 33944,
+        "Sensorknoten0014": 33944,
+        "Sensorknoten0008": 33915,
+        "Sensorknoten0009": 33914,
+        "Sensorknoten0012": 33905,
+        "Sensorknoten0015": 33893,
+        "Sensorknoten0016": 33892
+      },
+      "date_range": [
+        "2022-07-04 14:10:54.259355+00:00",
+        "2022-07-08 12:29:11.246358+00:00"
+      ]
+    },
+    "indoor_fire_detection_multisensornodes_dataset.csv": {
+      "rows": 304920,
+      "cols": [
+        "Unnamed: 0",
+        "Sensor_ID",
+        "CO2_Room",
+        "CO_Room",
+        "H2_Room",
+        "Humidity_Room",
+        "PM05_Room",
+        "PM100_Room",
+        "PM10_Room",
+        "PM25_Room",
+        "PM40_Room",
+        "PM_Room_Typical_Size",
+        "PM_Total_Room",
+        "Temperature_Room",
+        "UV_Room",
+        "VOC_Room",
+        "VOC_Room_RAW",
+        "scenario_label",
+        "experiment_number",
+        "progress_label",
+        "anomaly_label",
+        "ternary_label",
+        "fire_label",
+        "fire_label_control"
+      ],
+      "missing_total_pct": 0.0,
+      "scenario_label": {
+        "Background": 260679,
+        "Ethanol": 9117,
+        "Lunts": 9050,
+        "Wood": 8158,
+        "Cable": 7493,
+        "Candles": 6126,
+        "Deodorant": 2714,
+        "Hairspray": 1583
+      },
+      "anomaly_label": {
+        "Normal": 255499,
+        "Anomaly": 49421
+      },
+      "ternary_label": {
+        "Background": 274093,
+        "Fire": 30827
+      },
+      "fire_label": {
+        "NoFire": 274093,
+        "Fire": 30827
+      },
+      "progress_label": {
+        "Unknown": 255499,
+        "Ventilating": 19612,
+        "Glowing": 9155,
+        "Outgasing": 7726,
+        "End_of_Experiment": 7277,
+        "Ignition": 2691,
+        "Smoldering": 1695,
+        "Flaming": 1017,
+        "Spray": 248
+      },
+      "Sensor_ID": {
+        "sensornode0008": 33880,
+        "sensornode0015": 33880,
+        "sensornode0010": 33880,
+        "sensornode0012": 33880,
+        "sensornode0013": 33880,
+        "sensornode0014": 33880,
+        "sensornode0011": 33880,
+        "sensornode0016": 33880,
+        "sensornode0009": 33880
+      }
+    }
+  },
+  "DS03": {
+    "rows": 2900,
+    "cols": [
+      "Unnamed: 0",
+      "Date",
+      "Sensor_ID",
+      "CO2_Room",
+      "CO_Room",
+      "H2_Room",
+      "Humidity_Room",
+      "PM05_Room",
+      "PM100_Room",
+      "PM10_Room",
+      "PM25_Room",
+      "PM40_Room",
+      "PM_Room_Typical_Size",
+      "PM_Total_Room",
+      "Temperature_Room",
+      "VOC_Room",
+      "VOC_Room_RAW",
+      "scenario_label",
+      "intensity_label",
+      "number_label",
+      "UV_Room",
+      "Interval_label",
+      "CO2_Room_Trend",
+      "CO_Room_Trend",
+      "H2_Room_Trend",
+      "PM05_Room_Trend",
+      "PM10_Room_Trend",
+      "PM25_Room_Trend",
+      "PM40_Room_Trend",
+      "PM100_Room_Trend",
+      "PM_Room_Typical_Size_Trend",
+      "VOC_Room_RAW_Trend"
+    ],
+    "scenario_label": {
+      "Ventilation": 1219,
+      "HeptanFlame": 314,
+      "PU": 267,
+      "Cable": 198,
+      "Lunts": 191,
+      "Candles": 187,
+      "CO": 177,
+      "H2": 176,
+      "Wood": 171
+    },
+    "intensity_label": {
+      "1": 1651,
+      "3": 458,
+      "2": 452,
+      "4": 339
+    },
+    "Sensor_ID": {
+      "sensornode0005": 725,
+      "sensornode0006": 725,
+      "sensornode0007": 725,
+      "sensornode0008": 725
+    },
+    "date_range": [
+      "0",
+      "7240"
+    ],
+    "missing_by_col": {
+      "number_label": 1.0,
+      "UV_Room": 1.0
+    }
+  },
+  "DS04": {
+    "carton_1.csv": {
+      "rows": 330,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "1": 180,
+        "2": 99,
+        "0": 51
+      },
+      "Detector": {
+        "OFF": 231,
+        "ON": 99
+      },
+      "time_sample": [
+        "0:00:00",
+        "0:00:01",
+        "0:00:02",
+        "0:05:28",
+        "0:05:29"
+      ]
+    },
+    "carton_2.csv": {
+      "rows": 456,
+      "cols": [
+        "Time",
+        "Reading ID#",
+        "Humidity%",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "1": 319,
+        "0": 91,
+        "2": 46
+      },
+      "Detector": {
+        "OFF": 411,
+        "ON": 45
+      },
+      "time_sample": [
+        "0:00:00",
+        "0:00:01",
+        "0:00:02",
+        "0:07:36",
+        "0:07:37"
+      ]
+    },
+    "clothing_1.csv": {
+      "rows": 918,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity%",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "2": 513,
+        "1": 392,
+        "0": 13
+      },
+      "Detector": {
+        "ON": 513,
+        "OFF": 405
+      },
+      "time_sample": [
+        "0:00:00",
+        "0:00:01",
+        "0:00:02",
+        "0:15:16",
+        "0:15:17"
+      ]
+    },
+    "clothing_2.csv": {
+      "rows": 2299,
+      "cols": [
+        "Time",
+        "Reading ID#",
+        "Humidity%",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "2": 1117,
+        "1": 1059,
+        "0": 123
+      },
+      "Detector": {
+        "OFF": 1217,
+        "ON": 1082
+      },
+      "time_sample": [
+        "0:00:00",
+        "0:00:01",
+        "0:00:02",
+        "0:38:24",
+        "0:38:25"
+      ]
+    },
+    "electrical_1.csv": {
+      "rows": 1140,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity ",
+        " Temperature  ",
+        " MQ139",
+        "  TVOC",
+        " eCO2 ",
+        " Detector",
+        "Status"
+      ],
+      "Status": {
+        "1": 1091,
+        "2": 29,
+        "0": 20
+      },
+      "Detector": null,
+      "time_sample": [
+        "0:00:00",
+        "0:00:02",
+        "0:00:04",
+        "0:37:56",
+        "0:37:58"
+      ]
+    },
+    "electrical_2.csv": {
+      "rows": 991,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "1": 970,
+        "0": 14,
+        "2": 7
+      },
+      "Detector": {
+        "OFF": 984,
+        "ON": 7
+      },
+      "time_sample": [
+        "0:00:00",
+        "0:00:02",
+        "0:00:04",
+        "0:32:58",
+        "0:33:00"
+      ]
+    },
+    "electrical_3.csv": {
+      "rows": 2689,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity",
+        "Temperature",
+        "MQ139",
+        "TVOC",
+        "eCO2",
+        "Detector",
+        "Status"
+      ],
+      "Status": {
+        "0": 2304,
+        "1": 337,
+        "2": 48
+      },
+      "Detector": {
+        "OFF": 2641,
+        "ON": 48
+      },
+      "time_sample": [
+        "11:50:28",
+        "11:50:29",
+        "11:50:30",
+        "12:35:23",
+        "12:35:24"
+      ]
+    },
+    "electrical_4.csv": {
+      "rows": 2974,
+      "cols": [
+        "Time",
+        "Reading ID",
+        "Humidity ",
+        "Temperature  ",
+        " MQ139",
+        "  TVOC",
+        " eCO2 ",
+        " Detector",
+        "Status"
+      ],
+      "Status": {
+        "1": 2317,
+        "2": 442,
+        "0": 215
+      },
+      "Detector": null,
+      "time_sample": [
+        "15:06:28",
+        "15:06:29",
+        "15:06:30",
+        "15:56:00",
+        "15:56:01"
+      ]
+    }
+  },
+  "DS05": {
+    "total_csvs": 98,
+    "folders": {
+      "Large Scale 1": 19,
+      "Large Scale 2": 23,
+      "Large Scale 3": 23,
+      "Small Scale": 33
+    },
+    "sample_cols": [
+      "MLX_259",
+      "MLC_259",
+      "MLV_259",
+      "MLN_259",
+      "MLX_446",
+      "MLC_446",
+      "MLV_446",
+      "MLN_446",
+      "Seconds",
+      "CO2",
+      "CO",
+      "PID",
+      "Campaign",
+      "Type",
+      "Experiment",
+      "Day",
+      "Experiment_order"
+    ],
+    "sample_head": [
+      {
+        "MLX_259": 1.7122938576767458e-06,
+        "MLC_259": 1.593358995082393e-06,
+        "MLV_259": 2.0290125520423734e-06,
+        "MLN_259": 1.3912786232156658e-06,
+        "MLX_446": 9.66308556554899e-07,
+        "MLC_446": 1.0553761633628443e-06,
+        "MLV_446": 1.4546238842202909e-06,
+        "MLN_446": 1.6041562701552357e-06,
+        "Seconds": 1,
+        "CO2": 1.6077429174426707,
+        "CO": 1.1411995212064097,
+        "PID": 1.4064711817580853,
+        "Campaign": "LD1",
+        "Type": "Fire",
+        "Experiment": "TF2",
+        "Day": 1,
+        "Experiment_order": 1
+      },
+      {
+        "MLX_259": 1.7122938576767458e-06,
+        "MLC_259": 1.593358995082393e-06,
+        "MLV_259": 2.0290125520423734e-06,
+        "MLN_259": 1.3912786232156658e-06,
+        "MLX_446": 9.66308556554899e-07,
+        "MLC_446": 1.0553761633628443e-06,
+        "MLV_446": 1.4546238842202909e-06,
+        "MLN_446": 1.6041562701552357e-06,
+        "Seconds": 2,
+        "CO2": 1.6077429174426707,
+        "CO": 1.1411995212064097,
+        "PID": 1.4064711817580853,
+        "Campaign": "LD1",
+        "Type": "Fire",
+        "Experiment": "TF2",
+        "Day": 1,
+        "Experiment_order": 1
+      }
+    ],
+    "docx_previews": {
+      "Readme.docx": "   In the folder \"smoldering fires\u201d, you will find the measurements of different smoldering fire experiments and nuisances collected over 4 measurement campaigns. During the first stages of smoldering fires ,  a large variety of toxic emissions are release d  and  low - density of smoke  is  produced. Since most of the commercial fire detectors are based on the detection of smoke or air born particles, the early detection of smoldering fires represent s  a challenge for commercial detectors.  The dataset includ es two types of standard smoldering fires described in the  EN-5420  and  ISO-7240  standards. Specifically,  TF2  (4 pieces of wood of 75 x 20 x 20 mm) and  TF3  (40 cotton slats of 80 cm long) were selected.  Other types of smo ldering fires that can generate significant toxic emissions have been  also  considered;  PET  Plastic (50g),  PVC  Plastic (100g),  Electronics  (10cm2 circuit board) and  Cables  (10x 10cm pieces). On the other hand, a series of  scenarios  that may  induce  a chemical response to the gas sensors   and result to false alarms (nuisances)  were also included.   The selected nuisances were   scenarios com monly found in buildings,  specifically :  Ga",
+      "Readme_as.docx": "   In the folder \"smoldering fires\u201d, you will find the measurements of different smoldering fire experiments and nuisances collected over 4 measurement campaigns. During the first stages of smoldering fires ,  a large variety of toxic emissions are release d  and  low - density of smoke  is  produced. Since most of the commercial fire detectors are based on the detection of smoke or air born particles, the early detection of smoldering fires represent s  a challenge for commercial detectors.  The dataset includ es two types of standard smoldering fires described in the  EN-5420  and  ISO-7240  standards. Specifically,  TF2  (4 pieces of wood of 75 x 20 x 20 mm) and  TF3  (40 cotton slats of 80 cm long) were selected.  Other types of smo ldering fires that can generate significant toxic emissions have been  also  considered;  PET  Plastic (50g),  PVC  Plastic (100g),  Electronics  (10cm2 circuit board) and  Cables  (10x 10cm pieces). On the other hand, a series of  scenarios  that may  induce  a chemical response to the gas sensors   and result to false alarms (nuisances)  were also included.   The selected nuisances were   scenarios com monly found in buildings,  specifically :  Ga",
+      "~$Readme.docx": "ERR: File is not a zip file"
+    }
+  },
+  "DS06": {
+    "total_tsvs": 547,
+    "tsv_groups": {
+      "roomdata": 90,
+      "smokeboxdata": 457
+    },
+    "sample_tsv_name": "roomdata/Room Data/BHBG1T1.tsv",
+    "sample_tsv_lines": [
+      "Counter (s)\tCO2 (vol %)\tCO (ppm vol)\tT probe (deg C) \tRel Hum (%)\tRange (kW)\tHCN (ppm vol)\tTC #1 (deg C)\tTC #2 (deg C)\tTC #3 (deg C)\tTC #4 (deg C)\tMIC (pA)\tTrans (%)\tObsc (%/ft) smoothed",
+      "-60\t\t\t\t\t\t\t\t\t\t\t100.22\t99.69\t0.063",
+      "-59\t\t\t\t\t\t\t\t\t\t\t100.21\t99.69\t0.063",
+      "-58\t\t\t\t\t\t\t\t\t\t\t100.21\t99.68\t0.063",
+      "-57\t\t\t\t\t\t\t\t\t\t\t100.20\t99.68\t0.063",
+      "-56\t\t\t\t\t\t\t\t\t\t\t100.20\t99.68\t0.064",
+      "-55\t\t\t\t\t\t\t\t\t\t\t100.19\t99.68\t0.064",
+      "-54\t\t\t\t\t\t\t\t\t\t\t100.19\t99.68\t0.064",
+      "-53\t\t\t\t\t\t\t\t\t\t\t100.18\t99.68\t0.064",
+      "-52\t\t\t\t\t\t\t\t\t\t\t100.18\t99.68\t0.064",
+      "-51\t\t\t\t\t\t\t\t\t\t\t100.18\t99.68\t0.064",
+      "-50\t\t\t\t\t\t\t\t\t\t\t100.17\t99.68\t0.064",
+      "-49\t\t\t\t\t\t\t\t\t\t\t100.17\t99.68\t0.064",
+      "-48\t\t\t\t\t\t\t\t\t\t\t100.16\t99.68\t0.064",
+      "-47\t\t\t\t\t\t\t\t\t\t\t100.16\t99.68\t0.065"
+    ],
+    "excel_sheets": [
+      "I 01-14",
+      "PI01-04",
+      "IC001-04",
+      "P01-14",
+      "PCO01-07",
+      "PT01-02",
+      "Room I01-14",
+      "Room ICO01-04",
+      "Room PI01-04",
+      "Room P01-14",
+      "Room PCO01-07",
+      "Room PT01-02"
+    ]
+  },
+  "DS07": {
+    "total_csvs": 30,
+    "total_rows": 62349,
+    "cols": [
+      "Time (s)",
+      "Heat Release Rate (kW)",
+      "Burner HRR (kW)",
+      "Exhaust Mass Flow Rate (kg/s)",
+      "Oxygen (Vol Fr)",
+      "CO2 (Vol Fr)",
+      "CO (Vol Fr)",
+      "Radiant Heat Flux (kW/m^2)",
+      "Ksmoke (1/m)"
+    ],
+    "sample_time_min_max": [
+      -175.0,
+      1909.0
+    ]
+  },
+  "DS08": {
+    "rows": 62630,
+    "cols": [
+      "index",
+      "UTC",
+      "Temperature",
+      "Humidity",
+      "TVOC",
+      "eCO2",
+      "Raw_H2",
+      "Raw_Ethanol",
+      "Pressure",
+      "PM1",
+      "PM2",
+      "NC0",
+      "NC1",
+      "NC2",
+      "CNT",
+      "Fire_Alarm"
+    ],
+    "Fire_Alarm": {
+      "1": 44757,
+      "0": 17873
+    },
+    "UTC_range": [
+      1654712187,
+      1655130051
+    ],
+    "UTC_iso_range": [
+      "2022-06-08 18:16:27+00:00",
+      "2022-06-13 14:20:51+00:00"
+    ]
+  },
+  "DS09": {
+    "cng_sensor.xlsx": {
+      "total_rows": 8905,
+      "sheets": {
+        "cng_concentration_2022_03_08": {
+          "rows": 2035,
+          "units": [
+            "ppm"
+          ],
+          "min": 16.51448,
+          "max": 24.36055
+        },
+        "cng_concentration_2022_03_09": {
+          "rows": 2494,
+          "units": [
+            "ppm"
+          ],
+          "min": 11.11355,
+          "max": 18.98351
+        },
+        "cng_concentration_2022_03_10": {
+          "rows": 4292,
+          "units": [
+            "ppm"
+          ],
+          "min": 5.119911,
+          "max": 17.45523
+        },
+        "cng_concentration_2022_03_11": {
+          "rows": 84,
+          "units": [
+            "ppm"
+          ],
+          "min": 29.48616,
+          "max": 2316.778
+        }
+      }
+    },
+    "co_sensor.xlsx": {
+      "total_rows": 8891,
+      "sheets": {
+        "co_concentration_2022_03_08": {
+          "rows": 2036,
+          "units": [
+            "ppm"
+          ],
+          "min": 0.808322,
+          "max": 1.018015
+        },
+        "co_concentration_2022_03_09": {
+          "rows": 2470,
+          "units": [
+            "ppm"
+          ],
+          "min": 0.693474,
+          "max": 0.922853
+        },
+        "co_concentration_2022_03_10": {
+          "rows": 4300,
+          "units": [
+            "ppm"
+          ],
+          "min": 0.54484,
+          "max": 0.930028
+        },
+        "co_concentration_2022_03_11": {
+          "rows": 85,
+          "units": [
+            "ppm"
+          ],
+          "min": 0.560994,
+          "max": 112.6995
+        }
+      }
+    },
+    "flame_sensor.xlsx": {
+      "total_rows": 8918,
+      "sheets": {
+        "flame_indicator_2022_03_08": {
+          "rows": 2035,
+          "units": [
+            "raw values"
+          ],
+          "min": 0.253607,
+          "max": 1.488226
+        },
+        "flame_indicator_2022_03_09": {
+          "rows": 2492,
+          "units": [
+            "raw values"
+          ],
+          "min": 0.256541,
+          "max": 1.63084
+        },
+        "flame_indicator_2022_03_10": {
+          "rows": 4299,
+          "units": [
+            "raw values"
+          ],
+          "min": 0.258348,
+          "max": 1.57796
+        },
+        "flame_indicator_2022_03_11": {
+          "rows": 92,
+          "units": [
+            "raw values"
+          ],
+          "min": 0.307975,
+          "max": 4.780302
+        }
+      }
+    },
+    "lpg_sensor.xlsx": {
+      "total_rows": 8904,
+      "sheets": {
+        "lpg_concentration_2022_03_08": {
+          "rows": 2035,
+          "units": [
+            "ppm"
+          ],
+          "min": 20.02349,
+          "max": 26.63398
+        },
+        "lpg_concentration_2022_03_09": {
+          "rows": 2492,
+          "units": [
+            "ppm"
+          ],
+          "min": 17.15882,
+          "max": 23.70456
+        },
+        "lpg_concentration_2022_03_10": {
+          "rows": 4292,
+          "units": [
+            "ppm"
+          ],
+          "min": 13.0447,
+          "max": 25.78761
+        },
+        "lpg_concentration_2022_03_11": {
+          "rows": 85,
+          "units": [
+            "ppm"
+          ],
+          "min": 16.10371,
+          "max": 1158225.0
+        }
+      }
+    },
+    "smoke_sensor.xlsx": {
+      "total_rows": 8949,
+      "sheets": {
+        "smoke_concentration_2022_03_08": {
+          "rows": 2036,
+          "units": [
+            "ppm"
+          ],
+          "min": 13.75917,
+          "max": 18.17901
+        },
+        "smoke_concentration_2022_03_09": {
+          "rows": 2522,
+          "units": [
+            "ppm"
+          ],
+          "min": 12.46225,
+          "max": 1001.0
+        },
+        "smoke_concentration_2022_03_10": {
+          "rows": 4299,
+          "units": [
+            "ppm"
+          ],
+          "min": 9.916685,
+          "max": 18.8863
+        },
+        "smoke_concentration_2022_03_11": {
+          "rows": 92,
+          "units": [
+            "ppm"
+          ],
+          "min": 11.12063,
+          "max": 1179.42
+        }
+      }
+    }
+  },
+  "DS10": {
+    "rows": 1500,
+    "cols": [
+      "Timestamp",
+      "Temperature (C)",
+      "Humidity (%)",
+      "Pressure (hPa)",
+      "Gas Resistance (Ohms)",
+      "PM2.5",
+      "TVOC (ppb)",
+      "eCO2 (ppm)",
+      "VOC Index",
+      "MQ135 Value",
+      "Voltage",
+      "PPM"
+    ],
+    "last_col_counts": {
+      "0.337572593157929": 60,
+      "0.3381400144043391": 43,
+      "0.3358703294186988": 33,
+      "0.337005171911519": 27,
+      "0.3432734971119943": 26,
+      "0.3370051719115189": 25,
+      "0.3387074356507491": 23,
+      "0.3341680656794686": 22,
+      "0.3358955214928573": 22,
+      "0.3353281002464473": 21,
+      "0.332541378162714": 20,
+      "0.3336258365072171": 19,
+      "0.3358970209086635": 19,
+      "0.3319739569163039": 18,
+      "0.3393015483871239": 18,
+      "0.333058415260807": 17,
+      "0.3364377506651088": 17,
+      "0.3347606790000372": 16,
+      "0.3364629427392674": 16,
+      "0.3336510285813756": 16,
+      "0.3381652064784976": 15,
+      "0.3342184498277857": 14,
+      "0.3336006444330585": 14,
+      "0.3341932577536271": 13,
+      "0.3427060758655843": 13,
+      "0.3347873704900018": 12,
+      "0.3342199492435918": 12,
+      "0.333625836507217": 11,
+      "0.3364377506651089": 11,
+      "0.3353532923206058": 11,
+      "0.3398956611234986": 11,
+      "0.3404630823699087": 11,
+      "0.488291280527631": 10,
+      "0.3347606790000373": 10,
+      "0.3342436419019442": 10,
+      "0.3392748568971592": 10,
+      "0.3410305036163188": 10,
+      "0.3314317277440524": 9,
+      "0.331456919818211": 9,
+      "0.3341932577536272": 9,
+      "0.3370318634014836": 9,
+      "0.3381667058943038": 9,
+      "0.3398956611234987": 9,
+      "0.3387341271407139": 9,
+      "0.3421386546191743": 9,
+      "0.3353029081722887": 8,
+      "0.3326184538009958": 8,
+      "0.339868969633534": 8,
+      "0.4864939751212505": 7,
+      "0.3347858710741957": 7,
+      "0.3347354869258786": 7,
+      "0.3330836073349656": 7,
+      "0.3364644421550735": 7,
+      "0.3375992846478937": 7,
+      "0.3359207135670159": 7,
+      "0.4848891481519707": 6,
+      "0.4586907766371363": 6,
+      "0.4561033412503761": 6,
+      "0.3297798481531393": 6,
+      "0.3331087994091241": 6,
+      "0.3353295996622534": 6,
+      "0.3347606790000371": 6,
+      "0.3370303639856775": 6,
+      "0.3410038121263541": 6,
+      "0.4781299539112651": 5,
+      "0.4783190081510839": 5,
+      "0.4828434095135716": 5,
+      "0.487467078669585": 5,
+      "0.485520871572916": 5,
+      "0.4901382198307743": 5,
+      "0.4709745639371182": 5,
+      "0.4578137804332499": 5,
+      "0.3319991489904625": 5,
+      "0.3342184498277856": 5,
+      "0.3336762206555342": 5,
+      "0.3308643064976423": 5,
+      "0.3325161860885555": 5,
+      "0.3347873704900019": 5,
+      "0.3381933973842685": 5,
+      "0.3387074356507492": 5,
+      "0.3387326277249077": 5,
+      "0.3387341271407138": 5,
+      "0.340436390879944": 5,
+      "0.3415712333727642": 5,
+      "0.4773955384995122": 4,
+      "0.4810429436581136": 4,
+      "0.4792424778026556": 4,
+      "0.4874174447728222": 4,
+      "0.4846470358181071": 4,
+      "0.4864443412244877": 4,
+      "0.4873678108760593": 4,
+      "0.4746684425434049": 4,
+      "0.4700975677332319": 4,
+      "0.3347858710741958": 4,
+      "0.3303472693995494": 4,
+      "0.3319487648421454": 4,
+      "0.3325161860885554": 4,
+      "0.3330584152608069": 4,
+      "0.3370303639856774": 4,
+      "0.335922212982822": 4,
+      "0.3376259761378584": 4,
+      "0.3398422781435693": 4,
+      "0.3331339914832826": 4,
+      "0.3337014127296927": 4,
+      "0.3342688339761027": 4,
+      "0.3387608186306785": 4,
+      "0.3393282398770885": 4,
+      "0.3393282398770886": 4,
+      "0.3415979248627289": 4,
+      "0.3415445418827995": 4,
+      "0.3421386546191742": 4,
+      "0.3426793843756196": 4,
+      "0.4772529577073787": 3,
+      "0.4763759615034924": 3,
+      "0.4781764273589504": 3,
+      "0.477299431155064": 3,
+      "0.4782725347033986": 3,
+      "0.4764224349511776": 3,
+      "0.475498965299606": 3,
+      "0.4830886822965127": 3,
+      "0.4894663438602988": 3,
+      "0.4883409144243939": 3,
+      "0.4855705054696788": 3,
+      "0.4865436090180134": 3,
+      "0.4828465699626491": 3,
+      "0.4865900824656986": 3,
+      "0.4892147501792026": 3,
+      "0.4892147501792027": 3,
+      "0.4630322044316692": 3,
+      "0.4569367842293636": 3,
+      "0.4552263450464898": 3,
+      "0.4543493488426035": 3,
+      "0.4561498146980615": 3,
+      "0.4569832576770489": 3,
+      "0.3308894985718009": 3,
+      "0.3303220773253908": 3,
+      "0.3303220773253909": 3,
+      "0.3298050402272978": 3,
+      "0.3281279685622261": 3,
+      "0.3297546560789807": 3,
+      "0.3302968852512323": 3,
+      "0.3314065356698939": 3,
+      "0.3315088033823342": 3,
+      "0.3364644421550736": 3,
+      "0.335354791736412": 3,
+      "0.3353814832263766": 3,
+      "0.3381933973842684": 3,
+      "0.3347354869258787": 3,
+      "0.3331591835574412": 3,
+      "0.3336510285813755": 3,
+      "0.3330332231866485": 3,
+      "0.3388112027789956": 3,
+      "0.337651168212017": 3,
+      "0.3398689696335339": 3,
+      "0.3376244767220523": 3,
+      "0.3387593192148723": 3,
+      "0.3404096993899793": 3,
+      "0.3399223526134634": 3,
+      "0.3405164653498381": 3,
+      "0.3421119631292096": 3,
+      "0.3409771206363894": 3,
+      "0.4746716029924825": 2,
+      "0.4755485991963688": 2,
+      "0.4764720688479405": 2,
+      "0.4773490650518268": 2,
+      "0.4772994311550641": 2,
+      "0.4791960043549702": 2,
+      "0.4782229008066357": 2,
+      "0.4791463704582073": 2,
+      "0.4839656785003991": 2,
+      "0.4849387820487336": 2,
+      "0.4857661443558571": 2,
+      "0.4837668791651433": 2,
+      "0.4866927744565063": 2,
+      "0.4876162441080779": 2,
+      "0.4885397137596496": 2,
+      "0.4885428742087272": 2,
+      "0.4837235661665355": 2,
+      "0.4874670786695851": 2,
+      "0.4866397163624615": 2,
+      "0.4847927770593182": 2,
+      "0.4838196735109836": 2,
+      "0.482896203859412": 2,
+      "0.4837700396142207": 2,
+      "0.4845974019213443": 2,
+      "0.4755919121949767": 2,
+      "0.4710210373848035": 2,
+      "0.4691740980816602": 2,
+      "0.4604447690449091": 2,
+      "0.3225275352331837": 2,
+      "0.3326674392381658": 2,
+      "0.3332096684104174": 2,
+      "0.3337518975826689": 2,
+      "0.3336762206555341": 2,
+      "0.3292376189808878": 2,
+      "0.3286701977344777": 2,
+      "0.3292124269067292": 2,
+      "0.3320762246287443": 2,
+      "0.3320510325545857": 2,
+      "0.3314836113081757": 2,
+      "0.3336777200713403": 2,
+      "0.3353295996622533": 2,
+      "0.3358955214928574": 2,
+      "0.3353547917364119": 2,
+      "0.3365163257191968": 2,
+      "0.3376259761378583": 2,
+      "0.3348110631483543": 2,
+      "0.3331591835574411": 2,
+      "0.3337266048038512": 2,
+      "0.3330836073349655": 2,
+      "0.3370822475498007": 2,
+      "0.3382437815325855": 2,
+      "0.3370837469656068": 2,
+      "0.3375977852320875": 2,
+      "0.3404897738598734": 2,
+      "0.4737481333409108": 1,
+      "0.4782260612557132": 1,
+      "0.479149530907285": 1,
+      "0.4800265271111713": 1,
+      "0.4800265271111712": 1,
+      "0.4754524918519207": 1,
+      "0.4792424778026555": 1,
+      "0.4783190081510837": 1,
+      "0.4755950726440541": 1,
+      "0.4773955384995121": 1,
+      "0.4792424778026554": 1,
+      "0.4773459046027493": 1,
+      "0.4764224349511778": 1,
+      "0.4791463704582074": 1,
+      "0.4809468363136654": 1,
+      "0.480069840109779": 1,
+      "0.4821652126449409": 1,
+      "0.4858622517003052": 1,
+      "0.4867392479041916": 1,
+      "0.4875666102113151": 1,
+      "0.4866896140074287": 1,
+      "0.4837668791651432": 1,
+      "0.4837204057174581": 1,
+      "0.4827969360658863": 1,
+      "0.4847962012566002": 1,
+      "0.487616244108078": 1,
+      "0.4866431405597434": 1,
+      "0.4875697706603926": 1,
+      "0.4885428742087271": 1,
+      "0.4903898135118704": 1,
+      "0.4913132831634421": 1,
+      "0.4922367528150137": 1,
+      "0.4931602224665855": 1,
+      "0.4902374876243": 1,
+      "0.4893140179727283": 1,
+      "0.4845974019213444": 1,
+      "0.4855705054696789": 1,
+      "0.4828000965149638": 1,
+      "0.4856201393664416": 1,
+      "0.4893636518694912": 1,
+      "0.4883905483211567": 1,
+      "0.4883905483211566": 1,
+      "0.4884401822179195": 1,
+      "0.4847431431625553": 1,
+      "0.4857162467108898": 1,
+      "0.485666612814127": 1,
+      "0.4856169789173642": 1,
+      "0.4874174447728221": 1,
+      "0.4873678108760592": 1,
+      "0.4873181769792965": 1,
+      "0.4910616894823461": 1,
+      "0.491061689482346": 1,
+      "0.4864443412244876": 1,
+      "0.4837204057174579": 1,
+      "0.4846438753690296": 1,
+      "0.4846438753690297": 1,
+      "0.4774420119471975": 1,
+      "0.4765650157433111": 1,
+      "0.4737449728918333": 1,
+      "0.4728215032402616": 1,
+      "0.4718980335886899": 1,
+      "0.4700510942855465": 1,
+      "0.4665401892472147": 1,
+      "0.4656631930433283": 1,
+      "0.4647861968394419": 1,
+      "0.4639092006355556": 1,
+      "0.4621987614526818": 1,
+      "0.4613217652487954": 1,
+      "0.4595677728410227": 1,
+      "0.4586472234122373": 1,
+      "0.4569803374542625": 1,
+      "0.4552263450464897": 1,
+      "0.453515905863616": 1,
+      "0.4570268109019479": 1,
+      "0.4579038071058342": 1,
+      "0.4587372500848216": 1,
+      "0.4556387691541784": 1,
+      "0.4540127352789908": 1,
+      "0.4400720033891859": 1,
+      "0.4293609835357238": 1,
+      "0.4182959507836096": 1,
+      "0.4059473616250801": 1,
+      "0.3986675028516222": 1,
+      "0.3919060798874043": 1,
+      "0.385686886095438": 1,
+      "0.3797589061102075": 1,
+      "0.3719830990395316": 1,
+      "0.3645308606385173": 1,
+      "0.3577694376742994": 1,
+      "0.3504895789008414": 1,
+      "0.3432097201273835": 1,
+      "0.3359298613539256": 1,
+      "0.3294834455594551": 1,
+      "0.3218450263913508": 1,
+      "0.3136881714140066": 1,
+      "0.3064083126405486": 1,
+      "0.302745370606974": 1,
+      "0.2976099815179436": 1,
+      "0.3047892904435306": 1,
+      "0.3092811165050264": 1,
+      "0.3141269554651742": 1,
+      "0.3208237720781474": 1,
+      "0.3208237720781473": 1,
+      "0.3236371856518453": 1,
+      "0.3257612201769648": 1,
+      "0.3251937989305548": 1,
+      "0.3263034493492164": 1,
+      "0.3273641143307079": 1,
+      "0.3284247793121995": 1,
+      "0.3289432151214396": 1,
+      "0.3300038801029311": 1,
+      "0.3305461092751827": 1,
+      "0.3316067742566743": 1,
+      "0.3326422471640073": 1,
+      "0.3337029121454989": 1,
+      "0.332024341064621": 1,
+      "0.3309146906459594": 1,
+      "0.3309146906459595": 1,
+      "0.3303724614737079": 1,
+      "0.3292628110550463": 1,
+      "0.3337029121454988": 1,
+      "0.3331606829732473": 1,
+      "0.3309665742100827": 1,
+      "0.333108799409124": 1,
+      "0.3324909940143969": 1,
+      "0.3358970209086634": 1,
+      "0.3342451413177503": 1,
+      "0.3359489044727867": 1,
+      "0.3370585548914483": 1,
+      "0.3353029081722886": 1,
+      "0.3359207135670158": 1,
+      "0.3325917623110311": 1,
+      "0.3353532923206057": 1,
+      "0.3365400183775492": 1,
+      "0.3365148263033906": 1,
+      "0.3376763602861755": 1,
+      "0.3382437815325856": 1,
+      "0.3393534319512472": 1,
+      "0.3387860107048371": 1,
+      "0.338218589458427": 1,
+      "0.3330836073349654": 1,
+      "0.3353281002464472": 1,
+      "0.3375977852320876": 1,
+      "0.3387326277249076": 1,
+      "0.3381667058943037": 1,
+      "0.3415979248627288": 1,
+      "0.342165346109139": 1,
+      "0.3376244767220522": 1,
+      "0.3381918979684623": 1,
+      "0.3410838865962482": 1,
+      "0.3399490441034281": 1,
+      "0.339381622857018": 1,
+      "0.3387875101206433": 1,
+      "0.3387608186306784": 1,
+      "0.3421119631292095": 1,
+      "0.3432734971119944": 1,
+      "0.3409771206363895": 1,
+      "0.3421653461091389": 1
+    },
+    "ts_range": [
+      "2025-07-09 12:56:31",
+      "2025-07-09 15:21:50"
+    ]
+  },
+  "DS11": {
+    "rows": 9357,
+    "cols": [
+      "Date",
+      "Time",
+      "CO(GT)",
+      "PT08.S1(CO)",
+      "NMHC(GT)",
+      "C6H6(GT)",
+      "PT08.S2(NMHC)",
+      "NOx(GT)",
+      "PT08.S3(NOx)",
+      "NO2(GT)",
+      "PT08.S4(NO2)",
+      "PT08.S5(O3)",
+      "T",
+      "RH",
+      "AH"
+    ],
+    "sentinel_minus200_counts": {
+      "CO(GT)": 1683,
+      "PT08.S1(CO)": 366,
+      "NMHC(GT)": 8443,
+      "C6H6(GT)": 366,
+      "PT08.S2(NMHC)": 366,
+      "NOx(GT)": 1639,
+      "PT08.S3(NOx)": 366,
+      "NO2(GT)": 1642,
+      "PT08.S4(NO2)": 366,
+      "PT08.S5(O3)": 366,
+      "T": 366,
+      "RH": 366,
+      "AH": 366
+    }
+  },
+  "DS12": {
+    "rows": 19735,
+    "cols": [
+      "date",
+      "Appliances",
+      "lights",
+      "T1",
+      "RH_1",
+      "T2",
+      "RH_2",
+      "T3",
+      "RH_3",
+      "T4",
+      "RH_4",
+      "T5",
+      "RH_5",
+      "T6",
+      "RH_6",
+      "T7",
+      "RH_7",
+      "T8",
+      "RH_8",
+      "T9",
+      "RH_9",
+      "T_out",
+      "Press_mm_hg",
+      "RH_out",
+      "Windspeed",
+      "Visibility",
+      "Tdewpoint",
+      "rv1",
+      "rv2"
+    ],
+    "date_range": [
+      "2016-01-11 17:00:00",
+      "2016-05-27 18:00:00"
+    ]
+  },
+  "DS13": {
+    "total_rows": 13910,
+    "cols": 129,
+    "batches": 10,
+    "gas_class_counts": {
+      "2": 2926,
+      "1": 2565,
+      "3": 1641,
+      "6": 1833,
+      "5": 3009,
+      "4": 1936
+    }
+  },
+  "DS14": {
+    "anomaly-free": {
+      "files": 1,
+      "rows": 9405,
+      "anomaly_rows": 0
+    },
+    "valve1": {
+      "files": 16,
+      "rows": 18160,
+      "anomaly_rows": 6309
+    },
+    "valve2": {
+      "files": 4,
+      "rows": 4312,
+      "anomaly_rows": 1517
+    },
+    "other": {
+      "files": 14,
+      "rows": 14929,
+      "anomaly_rows": 5241
+    }
+  },
+  "DS15": {
+    "rows": 10892,
+    "cols": [
+      "Ia",
+      "Ib",
+      "VDC",
+      "IDC",
+      "T1",
+      "T2",
+      "T3",
+      "VD",
+      "FDD",
+      "Timestamp",
+      "Ia_original",
+      "Ia_arduino",
+      "Ib_original",
+      "Ib_arduino",
+      "IDC_original",
+      "IDC_arduino",
+      "Power_DC",
+      "Power_AC",
+      "Current_Imbalance",
+      "Temp_Diff_Max",
+      "Ia_Normalized",
+      "Ib_Normalized",
+      "VDC_RateOfChange",
+      "IDC_RateOfChange",
+      "VDC_MovingAvg",
+      "IDC_MovingAvg"
+    ],
+    "FDD_counts": {
+      "F0": 4295,
+      "F7": 1735,
+      "F2": 1122,
+      "F8": 1034,
+      "F6": 854,
+      "F1": 692,
+      "F5": 412,
+      "F3": 407,
+      "F4": 341
+    },
+    "readme_preview": "# PMSM Inverter Fault Dataset\n\n## Dataset Overview\nThis dataset contains comprehensive multi-sensor measurements from an inverter-driven PMSM system under various fault conditions. It provides valuable data for developing and validating fault detection and diagnosis algorithms in motor drive systems.\n\n### Key Features\n- 10,892 samples across 9 operational conditions\n- 8 raw sensor measurements\n- 15 derived features\n- Data collected at 10 Hz sampling rate\n- Fault scenarios including open-circuit, short-circuit, and overheating conditions\n\n### Keywords\n- PMSM\n- Fault Detection\n- Inverter Faults\n- Motor Drive Systems\n- Experimental Data\n- Machine Learning\n\n## Data Collection\n\n### Experimental Setup\nThe data was collected from a custom-built experimental setup consisting of:\n- Three-phase voltage source inverter with MOSFETs (IRF540N)\n- PMSM (converted DENSO car alternator)\n- Arduino-based control system\n- Multiple sensors for current, voltage, and temperature measurements\n\n### Sensor Specifications\n| Sensor Type | Application | Specifications |\n|-------------|-------------|----------------|\n| ACS712 20A | Current Measurement | Sensitivity: 100mV/A |\n| ACS712 with 100\u03a9 | Voltage Measurement | Voltage divider configuration |\n| 10k NTC | Temperature Measurement | With 10k resistor voltage divider |\n| SCANCON Encoder | Position Measurement | 100 PPR resolution |\n\n### Data Collection Protocol\n1. System initialization in normal operating condition\n2. Motor operation at constant speed "
+  },
+  "DS16": {
+    "rows": 21645,
+    "cols": [
+      "V-RMS",
+      "a-RMS",
+      "a-Peak",
+      "Crest",
+      "Temperature",
+      "V-RMS_2",
+      "a-RMS_2",
+      "a-Peak_2",
+      "Crest_2",
+      "Temperature_2",
+      "V-RMS_3",
+      "a-RMS_3",
+      "a-Peak_3",
+      "Crest_3",
+      "Temperature_3",
+      "Bearing State"
+    ],
+    "last_cols_sample": {
+      "a-Peak_3": {
+        "3.228461541": 12,
+        "3.238461549": 11,
+        "3.228461559": 11,
+        "3.163076914": 11,
+        "3.21000002": 10,
+        "3.24538462": 10,
+        "3.263846141": 10,
+        "3.193076941": 10,
+        "3.25615384": 10,
+        "3.25307692": 10
+      },
+      "Crest_3": {
+        "25.0": 277,
+        "26.29999924": 273,
+        "25.29999924": 266,
+        "25.70000076": 257,
+        "26.0": 256,
+        "25.39999962": 249,
+        "26.20000076": 237,
+        "26.60000038": 228,
+        "23.39999962": 222,
+        "25.60000038": 212
+      },
+      "Temperature_3": {
+        "26.20000076": 427,
+        "27.0": 390,
+        "26.89999962": 387,
+        "26.79999924": 350,
+        "27.20000076": 330,
+        "26.29999924": 320,
+        "26.10000038": 313,
+        "27.10000038": 299,
+        "26.60000038": 288,
+        "26.5": 249
+      },
+      "Bearing State": {
+        "5": 4617,
+        "6": 3670,
+        "1": 3294,
+        "4": 3130,
+        "3": 2635,
+        "2": 2634,
+        "7": 1665
+      }
+    }
+  },
+  "DS17": {
+    "rows": 10000,
+    "cols": [
+      "UDI",
+      "Product ID",
+      "Type",
+      "Air temperature [K]",
+      "Process temperature [K]",
+      "Rotational speed [rpm]",
+      "Torque [Nm]",
+      "Tool wear [min]",
+      "Machine failure",
+      "TWF",
+      "HDF",
+      "PWF",
+      "OSF",
+      "RNF"
+    ],
+    "Machine_failure": {
+      "0": 9661,
+      "1": 339
+    },
+    "failure_subtypes": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 19
+    }
+  },
+  "DS18": {
+    "classData_rows": 7861,
+    "classData_fault_tuples": {
+      "(0, 0, 0, 0)": 2365,
+      "(1, 0, 1, 1)": 1134,
+      "(1, 1, 1, 1)": 1133,
+      "(1, 0, 0, 1)": 1129,
+      "(0, 1, 1, 1)": 1096,
+      "(0, 1, 1, 0)": 1004
+    },
+    "detect_rows": 12001,
+    "detect_Output": {
+      "0": 6505,
+      "1": 5496
+    }
+  },
+  "DS19": {
+    "sheets": [
+      "NO2 node",
+      "CO node",
+      "NO2 stations and graphene senso"
+    ]
+  },
+  "DS20": {
+    "rows": 497749,
+    "cols": [
+      "id",
+      "time",
+      "site_id",
+      "sensor_ns_id",
+      "fire_alert_status",
+      "temperature_c",
+      "humidity_percent",
+      "air_pressure_pa",
+      "latitude",
+      "longitude"
+    ],
+    "fire_alert_status": {
+      "0": 496789,
+      "2": 956,
+      "1": 4
+    },
+    "sites": 4,
+    "sensors": 229,
+    "time_range": [
+      "2000-01-01 01:00:21.000 +0100",
+      "2024-11-15 11:06:17.000 +0100"
+    ]
+  }
+}

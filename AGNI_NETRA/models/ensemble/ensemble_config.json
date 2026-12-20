@@ -1,0 +1,33 @@
+{
+  "ensemble_id": "agni_netra_detection_ensemble",
+  "version": "1.0.0",
+  "members": [
+    {
+      "model_id": "yolo_fire_smoke_v2",
+      "weight": 0.5,
+      "classes": [
+        "fire",
+        "smoke"
+      ],
+      "val_threshold": 0.2
+    },
+    {
+      "model_id": "yolo_fire_only",
+      "weight": 0.5,
+      "classes": [
+        "fire"
+      ],
+      "val_threshold": 0.15
+    },
+    {
+      "model_id": "yolo_smoke_only",
+      "weight": 0.5,
+      "classes": [
+        "smoke"
+      ],
+      "val_threshold": 0.15
+    }
+  ],
+  "fusion_rule": "IoU >= 0.45 agreement boosts confidence; single-model high-conf >= 0.55 retained as candidate",
+  "safety_policy": "Advisory only; missing/corrupted frames return CRITICAL_DEGRADED/UNKNOWN."
+}

@@ -1,0 +1,12 @@
+# AGNI-NETRA Thermal Anomaly Configuration
+model_id: agni_netra_thermal_resnet
+architecture: resnet18
+pretrained_source: TorchVision ImageNet-1K pretrained weights (ResNet18_Weights.DEFAULT)
+dataset: CAM04_motor_thermal_images
+classes:
+  0: normal_thermal
+  1: thermal_hotspot_anomaly
+imgsz: 224
+epochs: 10
+val_threshold: 0.20
+calibration_note: Colorized FLIR C5 JPEG imagery; hotspot classification only (no calibrated radiometric °C regression).

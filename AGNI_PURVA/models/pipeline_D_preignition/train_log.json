@@ -1,0 +1,10 @@
+{
+  "pipeline": "D_preignition_risk_research",
+  "dataset": "DS01_industrial_hall_fire (Outgasing/Short_Circuit vs Background)",
+  "n_train": 217262,
+  "n_train_pos": 9964,
+  "n_test": 1347,
+  "n_test_pos": 1347,
+  "test_recall_only_note": "DS01 test split has 0 normal rows (only unseen fire experiments), so FPR/PR-AUC cannot be measured on test alone.",
+  "test_preignition_recall": 0.2561
+}

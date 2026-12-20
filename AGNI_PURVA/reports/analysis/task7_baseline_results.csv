@@ -1,0 +1,10 @@
+task,model,eval_scope,n_samples,pos_samples,precision,recall,f1,pr_auc,fpr,false_positives,false_alarms_per_hour
+DS14_SKAB_Equipment_Anomaly,IsolationForest,unseen_test_exps,5568,1589,0.4854,0.0837,0.1428,0.4071,0.0354,141,91.16
+DS01->DS02_CrossFacility_Anomaly,IsolationForest,unseen_facility_DS02,305304,51977,0.9988,0.6909,0.8168,0.8884,0.0002,43,
+DS01_Fire_vs_Nuisance,RandomForest,unseen_test_exps,4693,3309,0.7424,0.4355,0.549,0.7993,0.3613,500,
+DS01->DS02_Fire_Transfer,RandomForest,unseen_facility_DS02,305304,38148,0.8816,0.6153,0.7248,0.8208,0.0118,3152,
+DS01_Fire_vs_Nuisance,XGBoost,unseen_test_exps,4693,3309,0.8049,0.4328,0.5629,0.8286,0.2507,347,
+DS01->DS02_Fire_Transfer,XGBoost,unseen_facility_DS02,305304,38148,0.7454,0.5855,0.6558,0.6736,0.0286,7630,
+DS05_Chemical_Fire_vs_Nuisance,XGBoost,unseen_test_exps,14035,7688,0.879,0.6465,0.745,0.8568,0.1078,684,35.09
+DS05_Chemical_Fire_vs_Nuisance_Seq,PyTorch_GRU,unseen_test_windows,1392,763,0.904,0.3827,0.5378,0.7803,0.0493,31,1.6
+DS15_PMSM_Electrical_Fault,RandomForest,unseen_test_faults,2380,1735,0.9549,1.0,0.9769,0.9994,0.1271,82,1240.34

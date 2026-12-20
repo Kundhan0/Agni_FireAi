@@ -1,0 +1,21 @@
+{
+  "pipeline": "B_chemical_fire_vs_nuisance",
+  "dataset": "DS05_en5420_chemical_fire_nuisance",
+  "feature_version": "v1_12_window_stats",
+  "features": [
+    "co_last",
+    "co2_last",
+    "voc_last",
+    "co_mean",
+    "co2_mean",
+    "voc_mean",
+    "co_std",
+    "co2_std",
+    "voc_std",
+    "co_delta",
+    "co2_delta",
+    "voc_delta"
+  ],
+  "algorithm": "XGBClassifier",
+  "split_method": "stratified_experiment_disjoint"
+}

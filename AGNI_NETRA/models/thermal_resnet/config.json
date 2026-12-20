@@ -1,0 +1,7 @@
+{
+  "model_id": "agni_netra_thermal_resnet",
+  "source_model": "thermal_anomaly_resnet18",
+  "dataset": "CAM04_motor_thermal_images",
+  "radiometric_calibrated": false,
+  "note": "Colorized FLIR C5 JPEG hotspot classifier; no calibrated \u00b0C regression."
+}

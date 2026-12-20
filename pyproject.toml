@@ -1,0 +1,10 @@
+[project]
+name = "agni-map"
+version = "2.0.0"
+description = "AGNI MAP — Unified Multimodal Fire Intelligence (AGNI-PURVA + AGNI-NETRA)"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "AGNI_PURVA/tests", "AGNI_NETRA/tests"]

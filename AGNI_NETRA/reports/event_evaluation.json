@@ -1,0 +1,61 @@
+{
+  "positive_videos_tested": 8,
+  "positive_events_detected": 4,
+  "missed_events": 4,
+  "event_recall": 0.5,
+  "mean_detection_delay_s": 1.61,
+  "negative_videos_tested": 8,
+  "negative_duration_s": 259.24,
+  "negative_false_events": 5,
+  "false_events_per_hour": 69.43,
+  "positive_details": [
+    {
+      "video": "posVideo1.868.avi",
+      "duration_s": 29.3,
+      "confirmed_events": 4,
+      "first_detection_s": 2.2
+    },
+    {
+      "video": "posVideo10.869.avi",
+      "duration_s": 7.84,
+      "confirmed_events": 6,
+      "first_detection_s": 0.23
+    },
+    {
+      "video": "posVideo11.870.avi",
+      "duration_s": 11.87,
+      "confirmed_events": 1,
+      "first_detection_s": 1.0
+    },
+    {
+      "video": "posVideo2.871.avi",
+      "duration_s": 17.02,
+      "confirmed_events": 0,
+      "first_detection_s": null
+    },
+    {
+      "video": "posVideo3.872.avi",
+      "duration_s": 12.71,
+      "confirmed_events": 0,
+      "first_detection_s": null
+    },
+    {
+      "video": "posVideo4.873.avi",
+      "duration_s": 55.22,
+      "confirmed_events": 0,
+      "first_detection_s": null
+    },
+    {
+      "video": "posVideo5.874.avi",
+      "duration_s": 80.28,
+      "confirmed_events": 0,
+      "first_detection_s": null
+    },
+    {
+      "video": "posVideo6.875.avi",
+      "duration_s": 25.8,
+      "confirmed_events": 1,
+      "first_detection_s": 3.0
+    }
+  ]
+}

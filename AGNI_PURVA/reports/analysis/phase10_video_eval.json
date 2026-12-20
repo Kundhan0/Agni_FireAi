@@ -1,0 +1,9 @@
+{
+  "neg_duration_s": 61.1,
+  "neg_fp_frames": 11,
+  "false_detections_per_hour": 648.55,
+  "pos_test_videos": 3,
+  "detected_pos_videos": 3,
+  "missed_events": 0,
+  "median_detection_delay_s": 5.0
+}

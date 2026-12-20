@@ -1,0 +1,14 @@
+{
+  "pipeline": "D_preignition_risk_research",
+  "features": [
+    "temperature",
+    "humidity",
+    "co",
+    "co2",
+    "hydrogen",
+    "voc",
+    "pm1",
+    "pm25",
+    "pm10"
+  ]
+}

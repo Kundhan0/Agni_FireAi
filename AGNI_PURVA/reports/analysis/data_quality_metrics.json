@@ -1,0 +1,1177 @@
+{
+  "DS01_industrial_hall_fire": {
+    "rows": 248502,
+    "experiments": 34,
+    "sensors": 9,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co",
+      "co2",
+      "hydrogen",
+      "voc",
+      "pm1",
+      "pm25",
+      "pm10"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co": 100.0,
+      "co2": 100.0,
+      "hydrogen": 100.0,
+      "voc": 100.0,
+      "pm1": 100.0,
+      "pm25": 100.0,
+      "pm10": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 207298,
+      "fire": 27521,
+      "nuisance": 13683
+    },
+    "has_ignition_timestamp": true,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2023-07-10 07:30:27+00:00",
+      "max": "2023-07-13 12:43:12+00:00",
+      "median_step_s": 1.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 20.4,
+        "median": 28.8,
+        "max": 35.2
+      },
+      "humidity": {
+        "min": 32.8,
+        "median": 42.7,
+        "max": 69.8
+      },
+      "co": {
+        "min": 0.0,
+        "median": 0.18,
+        "max": 216.81
+      },
+      "co2": {
+        "min": 0.0,
+        "median": 639.0,
+        "max": 2628.0
+      },
+      "hydrogen": {
+        "min": 0.0,
+        "median": 0.8,
+        "max": 49.2
+      },
+      "voc": {
+        "min": 0.0,
+        "median": 0.9,
+        "max": 36.2
+      },
+      "pm1": {
+        "min": 0.0,
+        "median": 2.0,
+        "max": 7447.0
+      },
+      "pm25": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 2654.0
+      },
+      "pm10": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 127.0
+      }
+    }
+  },
+  "DS02_en54_distributed_fire": {
+    "rows": 305304,
+    "experiments": 8,
+    "sensors": 9,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co",
+      "co2",
+      "hydrogen",
+      "voc",
+      "pm1",
+      "pm25",
+      "pm10"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co": 100.0,
+      "co2": 100.0,
+      "hydrogen": 100.0,
+      "voc": 100.0,
+      "pm1": 100.0,
+      "pm25": 100.0,
+      "pm10": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 253327,
+      "fire": 38148,
+      "nuisance": 13829
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2022-07-04 14:10:54.259355+00:00",
+      "max": "2022-07-08 12:29:11.246358+00:00",
+      "median_step_s": 0.6018445,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 23.7,
+        "median": 25.3,
+        "max": 28.1
+      },
+      "humidity": {
+        "min": 35.08,
+        "median": 43.6,
+        "max": 55.97
+      },
+      "co": {
+        "min": -1.3,
+        "median": 0.13,
+        "max": 32.22
+      },
+      "co2": {
+        "min": 97.0,
+        "median": 695.0,
+        "max": 1651.0
+      },
+      "hydrogen": {
+        "min": -2.25,
+        "median": 0.12,
+        "max": 16.36
+      },
+      "voc": {
+        "min": -1.6,
+        "median": 1.4,
+        "max": 75.3
+      },
+      "pm1": {
+        "min": 0.0,
+        "median": 1.0,
+        "max": 48301.0
+      },
+      "pm25": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 25572.0
+      },
+      "pm10": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 293.0
+      }
+    }
+  },
+  "DS03_small_scale_fire": {
+    "rows": 2900,
+    "experiments": 32,
+    "sensors": 4,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co",
+      "co2",
+      "hydrogen",
+      "voc",
+      "pm1",
+      "pm25",
+      "pm10"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co": 100.0,
+      "co2": 100.0,
+      "hydrogen": 100.0,
+      "voc": 100.0,
+      "pm1": 100.0,
+      "pm25": 100.0,
+      "pm10": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "fire": 1328,
+      "normal": 1219,
+      "nuisance": 353
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": 0.0,
+      "max": 7240.0,
+      "median_step_s": 10.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 15.0,
+        "median": 25.18,
+        "max": 26.95
+      },
+      "humidity": {
+        "min": 20.32,
+        "median": 41.83,
+        "max": 47.68
+      },
+      "co": {
+        "min": -2.31,
+        "median": 2.45,
+        "max": 149.52
+      },
+      "co2": {
+        "min": 459.1,
+        "median": 712.85,
+        "max": 5659.9
+      },
+      "hydrogen": {
+        "min": -2.15,
+        "median": 0.23,
+        "max": 45.67
+      },
+      "voc": {
+        "min": -0.47,
+        "median": 5.99,
+        "max": 27.98
+      },
+      "pm1": {
+        "min": 1.0,
+        "median": 19.0,
+        "max": 62875.0
+      },
+      "pm25": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 32636.0
+      },
+      "pm10": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 1560.0
+      }
+    }
+  },
+  "DS04_indoor_lab_fire": {
+    "rows": 11797,
+    "experiments": 8,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co2",
+      "tvoc"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co2": 100.0,
+      "tvoc": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 1,
+    "event_type_counts": {
+      "fire": 8966,
+      "normal": 2831
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": true,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2026-12-18 00:00:00+00:00",
+      "max": "2026-12-18 15:56:01+00:00",
+      "median_step_s": 1.0,
+      "negative_jumps": 5
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 20.6,
+        "median": 22.9,
+        "max": 25.3
+      },
+      "humidity": {
+        "min": 37.8,
+        "median": 60.7,
+        "max": 67.1
+      },
+      "co2": {
+        "min": 400.0,
+        "median": 471.0,
+        "max": 57330.0
+      },
+      "tvoc": {
+        "min": 0.0,
+        "median": 197.0,
+        "max": 39155.0
+      }
+    }
+  },
+  "DS05_en5420_chemical_fire_nuisance": {
+    "rows": 727138,
+    "experiments": 98,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "co",
+      "co2",
+      "voc"
+    ],
+    "active_sensor_coverage_pct": {
+      "co": 100.0,
+      "co2": 95.68,
+      "voc": 100.0
+    },
+    "active_columns_missing_pct": 1.0803,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "fire": 401684,
+      "nuisance": 325454
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": 0.001,
+      "max": 27960.0,
+      "median_step_s": 1.0,
+      "negative_jumps": 113
+    },
+    "sensor_ranges": {
+      "co": {
+        "min": -0.2357,
+        "median": 1.2778,
+        "max": 15.7219
+      },
+      "co2": {
+        "min": 0.0,
+        "median": 1.5186,
+        "max": 10.812
+      },
+      "voc": {
+        "min": 0.3419,
+        "median": 1.4061,
+        "max": 4291.5328
+      }
+    }
+  },
+  "DS06_nist_tn1947_smoke_alarm": {
+    "rows": 101173,
+    "experiments": 90,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co",
+      "co2"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 94.68,
+      "humidity": 94.68,
+      "co": 93.7,
+      "co2": 94.68
+    },
+    "active_columns_missing_pct": 4.4547,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "nuisance": 54298,
+      "fire": 41488,
+      "normal": 5387
+    },
+    "has_ignition_timestamp": true,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": -60.0,
+      "max": 2208.0,
+      "median_step_s": 1.0,
+      "negative_jumps": 89
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 0.0,
+        "median": 27.5,
+        "max": 39.7
+      },
+      "humidity": {
+        "min": 0.0,
+        "median": 51.6,
+        "max": 68.2
+      },
+      "co": {
+        "min": -3.0,
+        "median": 0.0,
+        "max": 521.0
+      },
+      "co2": {
+        "min": 0.0,
+        "median": 590.0,
+        "max": 42390.0
+      }
+    }
+  },
+  "DS07_nist_fcd_nrc_cabinets": {
+    "rows": 62349,
+    "experiments": 30,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "co",
+      "co2",
+      "power"
+    ],
+    "active_sensor_coverage_pct": {
+      "co": 100.0,
+      "co2": 100.0,
+      "power": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "fire": 54543,
+      "normal": 7806
+    },
+    "has_ignition_timestamp": true,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": -826.0,
+      "max": 3959.0,
+      "median_step_s": 1.0,
+      "negative_jumps": 29
+    },
+    "sensor_ranges": {
+      "co": {
+        "min": -0.7,
+        "median": 2.6,
+        "max": 123.7
+      },
+      "co2": {
+        "min": 410.4,
+        "median": 547.0,
+        "max": 2183.0
+      },
+      "power": {
+        "min": -5860.0,
+        "median": 40430.0,
+        "max": 642450.0
+      }
+    }
+  },
+  "DS08_iot_smoke_detection": {
+    "rows": 62630,
+    "experiments": 4,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co2",
+      "hydrogen",
+      "tvoc",
+      "pm1",
+      "pm25",
+      "pressure"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co2": 100.0,
+      "hydrogen": 100.0,
+      "tvoc": 100.0,
+      "pm1": 100.0,
+      "pm25": 100.0,
+      "pressure": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "fire": 44757,
+      "normal": 17873
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2022-06-08 18:16:27+00:00",
+      "max": "2022-06-13 14:20:51+00:00",
+      "median_step_s": 1.0,
+      "negative_jumps": 1
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": -22.01,
+        "median": 20.13,
+        "max": 59.93
+      },
+      "humidity": {
+        "min": 10.74,
+        "median": 50.15,
+        "max": 75.2
+      },
+      "co2": {
+        "min": 400.0,
+        "median": 400.0,
+        "max": 60000.0
+      },
+      "hydrogen": {
+        "min": 10668.0,
+        "median": 12924.0,
+        "max": 13803.0
+      },
+      "tvoc": {
+        "min": 0.0,
+        "median": 981.0,
+        "max": 60000.0
+      },
+      "pm1": {
+        "min": 0.0,
+        "median": 1.81,
+        "max": 14333.69
+      },
+      "pm25": {
+        "min": 0.0,
+        "median": 1.88,
+        "max": 45432.26
+      },
+      "pressure": {
+        "min": 930.852,
+        "median": 938.816,
+        "max": 939.861
+      }
+    }
+  },
+  "DS09_sb112_fire_smoke_gas": {
+    "rows": 44567,
+    "experiments": 20,
+    "sensors": 5,
+    "active_sensor_columns": [
+      "co",
+      "methane",
+      "voc"
+    ],
+    "active_sensor_coverage_pct": {
+      "co": 19.95,
+      "methane": 19.98,
+      "voc": 40.06
+    },
+    "active_columns_missing_pct": 55.0026,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 44475,
+      "anomaly": 65,
+      "fire": 27
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2022-03-08 10:38:48.810000+00:00",
+      "max": "2022-03-11 10:57:38.690000+00:00",
+      "median_step_s": 20.0,
+      "negative_jumps": 4
+    },
+    "sensor_ranges": {
+      "co": {
+        "min": 0.5448,
+        "median": 0.7811,
+        "max": 112.6995
+      },
+      "methane": {
+        "min": 5.1199,
+        "median": 14.1387,
+        "max": 2316.778
+      },
+      "voc": {
+        "min": 9.9167,
+        "median": 16.6459,
+        "max": 1158225.0
+      }
+    }
+  },
+  "DS10_iot_indoor_air_quality": {
+    "rows": 1500,
+    "experiments": 1,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co2",
+      "voc",
+      "tvoc",
+      "pm25",
+      "voltage",
+      "pressure"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "co2": 100.0,
+      "voc": 100.0,
+      "tvoc": 100.0,
+      "pm25": 100.0,
+      "voltage": 100.0,
+      "pressure": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 1500
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2025-07-09 12:56:31+00:00",
+      "max": "2025-07-09 15:21:50+00:00",
+      "median_step_s": 6.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 27.4441,
+        "median": 27.5904,
+        "max": 27.8116
+      },
+      "humidity": {
+        "min": 40.1068,
+        "median": 40.5638,
+        "max": 42.1043
+      },
+      "co2": {
+        "min": 400.0,
+        "median": 400.0,
+        "max": 453.0
+      },
+      "voc": {
+        "min": 92.0,
+        "median": 100.0,
+        "max": 112.0
+      },
+      "tvoc": {
+        "min": 0.0,
+        "median": 5.0,
+        "max": 46.0
+      },
+      "pm25": {
+        "min": 3.0,
+        "median": 6.0,
+        "max": 11.0
+      },
+      "voltage": {
+        "min": 0.2258,
+        "median": 0.2677,
+        "max": 0.3355
+      },
+      "pressure": {
+        "min": 887.2064,
+        "median": 888.1302,
+        "max": 889.1025
+      }
+    }
+  },
+  "DS11_uci_air_quality": {
+    "rows": 9357,
+    "experiments": 1,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "co",
+      "voc"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 96.09,
+      "humidity": 96.09,
+      "co": 82.01,
+      "voc": 96.09
+    },
+    "active_columns_missing_pct": 5.9442,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 9357
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2004-03-10 18:00:00+00:00",
+      "max": "2005-04-04 14:00:00+00:00",
+      "median_step_s": 3600.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": -1.9,
+        "median": 17.75,
+        "max": 44.6
+      },
+      "humidity": {
+        "min": 9.175,
+        "median": 49.55,
+        "max": 88.725
+      },
+      "co": {
+        "min": 0.0873,
+        "median": 1.5714,
+        "max": 10.3887
+      },
+      "voc": {
+        "min": 0.149,
+        "median": 8.2399,
+        "max": 63.7415
+      }
+    }
+  },
+  "DS12_uci_appliances_energy": {
+    "rows": 19735,
+    "experiments": 1,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "power",
+      "pressure"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "power": 100.0,
+      "pressure": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 19735
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2016-01-11 17:00:00+00:00",
+      "max": "2016-05-27 18:00:00+00:00",
+      "median_step_s": 600.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 16.0127,
+        "median": 20.5975,
+        "max": 26.0619
+      },
+      "humidity": {
+        "min": 30.8428,
+        "median": 40.5727,
+        "max": 53.9472
+      },
+      "power": {
+        "min": 60.0,
+        "median": 360.0,
+        "max": 6660.0
+      },
+      "pressure": {
+        "min": 972.3173,
+        "median": 1008.0476,
+        "max": 1029.6458
+      }
+    }
+  },
+  "DS13_uci_gas_sensor_drift_conc": {
+    "rows": 13910,
+    "experiments": 10,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "voc"
+    ],
+    "active_sensor_coverage_pct": {
+      "voc": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 6,
+    "event_type_counts": {
+      "anomaly": 8336,
+      "nuisance": 5574
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": false,
+      "timestamp_type": "none",
+      "monotonic_note": "No timestamp column in source"
+    },
+    "sensor_ranges": {
+      "voc": {
+        "min": -16757.5986,
+        "median": 19364.4394,
+        "max": 670687.3477
+      }
+    }
+  },
+  "DS14_skab_industrial_anomaly": {
+    "rows": 46806,
+    "experiments": 35,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "current",
+      "voltage",
+      "power",
+      "vibration",
+      "pressure"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "current": 100.0,
+      "voltage": 100.0,
+      "power": 100.0,
+      "vibration": 100.0,
+      "pressure": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 33739,
+      "equipment_fault": 13067
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2020-02-08 13:30:47+00:00",
+      "max": "2020-03-09 17:14:09+00:00",
+      "median_step_s": 1.0,
+      "negative_jumps": 8
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 65.089,
+        "median": 84.9984,
+        "max": 95.0114
+      },
+      "current": {
+        "min": 0.1498,
+        "median": 1.3691,
+        "max": 3.3184
+      },
+      "voltage": {
+        "min": 200.744,
+        "median": 229.8685,
+        "max": 255.324
+      },
+      "power": {
+        "min": 34.6946,
+        "median": 321.4364,
+        "max": 823.2094
+      },
+      "vibration": {
+        "min": 0.0156,
+        "median": 0.1056,
+        "max": 0.7616
+      },
+      "pressure": {
+        "min": -1.257,
+        "median": 0.0547,
+        "max": 1.6944
+      }
+    }
+  },
+  "DS15_pmsm_inverter_fault": {
+    "rows": 10892,
+    "experiments": 9,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "current",
+      "voltage",
+      "power"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "current": 100.0,
+      "voltage": 100.0,
+      "power": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "equipment_fault": 6597,
+      "normal": 4295
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": 0.0,
+      "max": 1089.1000000000001,
+      "median_step_s": 0.10000000000002274,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 11.4013,
+        "median": 14.1568,
+        "max": 32.6734
+      },
+      "current": {
+        "min": -1.1486,
+        "median": -0.2199,
+        "max": 0.2688
+      },
+      "voltage": {
+        "min": -85.5327,
+        "median": -21.9941,
+        "max": 31.7693
+      },
+      "power": {
+        "min": -16.4565,
+        "median": 7.5953,
+        "max": 39.9658
+      }
+    }
+  },
+  "DS16_ball_bearing_vibration": {
+    "rows": 21645,
+    "experiments": 7,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "temperature",
+      "vibration"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "vibration": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "equipment_fault": 18351,
+      "normal": 3294
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "relative_seconds",
+      "min": 0.0,
+      "max": 2597280.0,
+      "median_step_s": 120.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 4.0554,
+        "median": 7.3077,
+        "max": 28.0
+      },
+      "vibration": {
+        "min": 0.5285,
+        "median": 2.6406,
+        "max": 7.2388
+      }
+    }
+  },
+  "DS17_uci_ai4i_2020_maintenance": {
+    "rows": 10000,
+    "experiments": 3,
+    "sensors": 10000,
+    "active_sensor_columns": [
+      "temperature",
+      "power"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "power": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 9661,
+      "equipment_fault": 339
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": false,
+      "timestamp_type": "none",
+      "monotonic_note": "No timestamp column in source"
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": 32.55,
+        "median": 36.95,
+        "max": 40.65
+      },
+      "power": {
+        "min": 1148.4406,
+        "median": 6271.0273,
+        "max": 10469.923
+      }
+    }
+  },
+  "DS18_electrical_grid_faults": {
+    "rows": 7861,
+    "experiments": 6,
+    "sensors": 1,
+    "active_sensor_columns": [
+      "current",
+      "voltage"
+    ],
+    "active_sensor_coverage_pct": {
+      "current": 100.0,
+      "voltage": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "equipment_fault": 5496,
+      "normal": 2365
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": false,
+      "timestamp_type": "none",
+      "monotonic_note": "No timestamp column in source"
+    },
+    "sensor_ranges": {
+      "current": {
+        "min": 17.0836,
+        "median": 404.9582,
+        "max": 638.4913
+      },
+      "voltage": {
+        "min": 0.0104,
+        "median": 0.2843,
+        "max": 0.4443
+      }
+    }
+  },
+  "DS19_lora_gas_leakage": {
+    "rows": 305,
+    "experiments": 2,
+    "sensors": 2,
+    "active_sensor_columns": [
+      "co",
+      "voc"
+    ],
+    "active_sensor_coverage_pct": {
+      "co": 16.07,
+      "voc": 83.93
+    },
+    "active_columns_missing_pct": 33.4426,
+    "duplicate_sensor_records": 0,
+    "event_type_counts": {
+      "normal": 276,
+      "anomaly": 29
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 83.88,
+      "min": "2020-07-27 15:24:30+00:00",
+      "max": "2020-07-28 12:08:30+00:00",
+      "median_step_s": 300.0,
+      "negative_jumps": 0
+    },
+    "sensor_ranges": {
+      "co": {
+        "min": 32.0,
+        "median": 62.0,
+        "max": 139.0
+      },
+      "voc": {
+        "min": 25.0,
+        "median": 32.0,
+        "max": 43.0
+      }
+    }
+  },
+  "DS20_resisto_fire_sensors": {
+    "rows": 497749,
+    "experiments": 4,
+    "sensors": 229,
+    "active_sensor_columns": [
+      "temperature",
+      "humidity",
+      "pressure"
+    ],
+    "active_sensor_coverage_pct": {
+      "temperature": 100.0,
+      "humidity": 100.0,
+      "pressure": 100.0
+    },
+    "active_columns_missing_pct": 0.0,
+    "duplicate_sensor_records": 7526,
+    "event_type_counts": {
+      "normal": 496789,
+      "fire": 956,
+      "anomaly": 4
+    },
+    "has_ignition_timestamp": false,
+    "has_alarm_timestamp": false,
+    "timestamp_check": {
+      "has_timestamps": true,
+      "timestamp_type": "datetime",
+      "parseable_pct": 100.0,
+      "min": "2000-01-01 00:00:21+00:00",
+      "max": "2024-11-15 10:06:17+00:00",
+      "median_step_s": 124.0,
+      "negative_jumps": 39174
+    },
+    "sensor_ranges": {
+      "temperature": {
+        "min": -1.0,
+        "median": 20.0,
+        "max": 53.4
+      },
+      "humidity": {
+        "min": -1.0,
+        "median": -1.0,
+        "max": 100.0
+      },
+      "pressure": {
+        "min": 620.81,
+        "median": 1011.27,
+        "max": 1036.91
+      }
+    }
+  }
+}

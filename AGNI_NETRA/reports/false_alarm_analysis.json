@@ -1,0 +1,112 @@
+{
+  "cam09_welding_sparks": {
+    "total_welding_spark_images": 6,
+    "false_fire_count": 0,
+    "false_smoke_count": 0,
+    "false_positive_rate": 0.0,
+    "samples": [
+      {
+        "file": "cam09_weld_020.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      },
+      {
+        "file": "cam09_weld_021.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      },
+      {
+        "file": "cam09_weld_022.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      },
+      {
+        "file": "cam09_weld_023.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      },
+      {
+        "file": "cam09_weld_024.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      },
+      {
+        "file": "cam09_weld_025.jpg",
+        "state": "NORMAL",
+        "fire_conf": 0.0,
+        "smoke_conf": 0.0
+      }
+    ]
+  },
+  "cam01_negative_videos": {
+    "videos_evaluated": 8,
+    "total_duration_s": 259.24,
+    "raw_fp_frames": 26,
+    "tracked_fp_events": 5,
+    "raw_false_detections_per_hour": 361.06,
+    "tracked_false_events_per_hour": 69.43,
+    "per_video": [
+      {
+        "video": "negsVideo1.858.avi",
+        "duration_s": 189.6,
+        "sampled_frames": 30,
+        "raw_fp_frames": 0,
+        "tracked_fp_events": 0
+      },
+      {
+        "video": "negsVideo10.1072.avi",
+        "duration_s": 9.84,
+        "sampled_frames": 30,
+        "raw_fp_frames": 18,
+        "tracked_fp_events": 3
+      },
+      {
+        "video": "negsVideo11.1073.avi",
+        "duration_s": 7.2,
+        "sampled_frames": 23,
+        "raw_fp_frames": 0,
+        "tracked_fp_events": 0
+      },
+      {
+        "video": "negsVideo12.1074.avi",
+        "duration_s": 26.11,
+        "sampled_frames": 30,
+        "raw_fp_frames": 0,
+        "tracked_fp_events": 0
+      },
+      {
+        "video": "negsVideo13.1075.avi",
+        "duration_s": 11.08,
+        "sampled_frames": 30,
+        "raw_fp_frames": 7,
+        "tracked_fp_events": 2
+      },
+      {
+        "video": "negsVideo14.1076.avi",
+        "duration_s": 1.87,
+        "sampled_frames": 6,
+        "raw_fp_frames": 0,
+        "tracked_fp_events": 0
+      },
+      {
+        "video": "negsVideo15.1078.avi",
+        "duration_s": 2.95,
+        "sampled_frames": 7,
+        "raw_fp_frames": 0,
+        "tracked_fp_events": 0
+      },
+      {
+        "video": "negsVideo16.1077.avi",
+        "duration_s": 10.59,
+        "sampled_frames": 23,
+        "raw_fp_frames": 1,
+        "tracked_fp_events": 0
+      }
+    ]
+  }
+}

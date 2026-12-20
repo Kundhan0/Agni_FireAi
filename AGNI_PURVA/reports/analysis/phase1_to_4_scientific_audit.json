@@ -1,0 +1,603 @@
+{
+  "phase1": {
+    "DS01_industrial_hall_fire": {
+      "split_experiments": {
+        "train": [
+          "DS01_Abrasive_Cutting_exp1.0",
+          "DS01_Background_exp0.0",
+          "DS01_CO_exp1.0",
+          "DS01_CO_exp2.0",
+          "DS01_Cable_exp0.0",
+          "DS01_Cable_exp2.0",
+          "DS01_Cable_exp3.0",
+          "DS01_Cable_exp4.0",
+          "DS01_Candles_exp1.0",
+          "DS01_Candles_exp4.0",
+          "DS01_Deodorant_exp1.0",
+          "DS01_Ethanol_exp1.0",
+          "DS01_Ethanol_exp2.0",
+          "DS01_Exhaust_exp1.0",
+          "DS01_Exhaust_exp2.0",
+          "DS01_Exhaust_exp3.0",
+          "DS01_Lunts_exp1.0",
+          "DS01_Lunts_exp2.0",
+          "DS01_Lunts_exp3.0",
+          "DS01_Smoke_exp2.0",
+          "DS01_Welding_exp1.0",
+          "DS01_Wood_exp1.0",
+          "DS01_Wood_exp4.0",
+          "DS01_Wood_exp5.0",
+          "DS01_Wood_exp6.0",
+          "DS01_Wood_exp7.0"
+        ],
+        "val": [
+          "DS01_Candles_exp2.0",
+          "DS01_Deodorant_exp2.0",
+          "DS01_Green_Waste_exp1.0",
+          "DS01_Wood_exp2.0"
+        ],
+        "test": [
+          "DS01_Candles_exp3.0",
+          "DS01_Deodorant_exp3.0",
+          "DS01_Smoke_exp1.0",
+          "DS01_Wood_exp3.0"
+        ]
+      },
+      "train_val_overlap": [],
+      "train_test_overlap": []
+    },
+    "DS05_en5420_chemical_fire_nuisance": {
+      "split_experiments": {
+        "train": [
+          "DS05_Large_Scale_1_Experiment_10_campLD1",
+          "DS05_Large_Scale_1_Experiment_11_campLD1",
+          "DS05_Large_Scale_1_Experiment_12_campLD1",
+          "DS05_Large_Scale_1_Experiment_13_campLD1",
+          "DS05_Large_Scale_1_Experiment_14_campLD1",
+          "DS05_Large_Scale_1_Experiment_15_campLD1",
+          "DS05_Large_Scale_1_Experiment_16_campLD1",
+          "DS05_Large_Scale_1_Experiment_17_campLD1",
+          "DS05_Large_Scale_1_Experiment_19_campLD1",
+          "DS05_Large_Scale_1_Experiment_2_campLD1",
+          "DS05_Large_Scale_1_Experiment_3_campLD1",
+          "DS05_Large_Scale_1_Experiment_4_campLD1",
+          "DS05_Large_Scale_1_Experiment_5_campLD1",
+          "DS05_Large_Scale_1_Experiment_7_campLD1",
+          "DS05_Large_Scale_1_Experiment_9_campLD1",
+          "DS05_Large_Scale_2_Experiment_10_campLD2",
+          "DS05_Large_Scale_2_Experiment_12_campLD2",
+          "DS05_Large_Scale_2_Experiment_14_campLD2",
+          "DS05_Large_Scale_2_Experiment_15_campLD2",
+          "DS05_Large_Scale_2_Experiment_16_campLD2",
+          "DS05_Large_Scale_2_Experiment_17_campLD2",
+          "DS05_Large_Scale_2_Experiment_18_campLD2",
+          "DS05_Large_Scale_2_Experiment_19_campLD2",
+          "DS05_Large_Scale_2_Experiment_1_campLD2",
+          "DS05_Large_Scale_2_Experiment_20_campLD2",
+          "DS05_Large_Scale_2_Experiment_23_campLD2",
+          "DS05_Large_Scale_2_Experiment_3_campLD2",
+          "DS05_Large_Scale_2_Experiment_4_campLD2",
+          "DS05_Large_Scale_2_Experiment_6_campLD2",
+          "DS05_Large_Scale_2_Experiment_7_campLD2",
+          "DS05_Large_Scale_2_Experiment_8_campLD2",
+          "DS05_Large_Scale_2_Experiment_9_campLD2",
+          "DS05_Large_Scale_3_Experiment_10_campLD3",
+          "DS05_Large_Scale_3_Experiment_11_campLD3",
+          "DS05_Large_Scale_3_Experiment_12_campLD3",
+          "DS05_Large_Scale_3_Experiment_17_campLD3",
+          "DS05_Large_Scale_3_Experiment_18_campLD3",
+          "DS05_Large_Scale_3_Experiment_19_campLD3",
+          "DS05_Large_Scale_3_Experiment_1_campLD3",
+          "DS05_Large_Scale_3_Experiment_20_campLD3",
+          "DS05_Large_Scale_3_Experiment_21_campLD3",
+          "DS05_Large_Scale_3_Experiment_22_campLD3",
+          "DS05_Large_Scale_3_Experiment_23_campLD3",
+          "DS05_Large_Scale_3_Experiment_2_campLD3",
+          "DS05_Large_Scale_3_Experiment_3_campLD3",
+          "DS05_Large_Scale_3_Experiment_8_campLD3",
+          "DS05_Large_Scale_3_Experiment_9_campLD3",
+          "DS05_Small_Scale_Experiment_10_campSD",
+          "DS05_Small_Scale_Experiment_12_campSD",
+          "DS05_Small_Scale_Experiment_14_campSD",
+          "DS05_Small_Scale_Experiment_15_campSD",
+          "DS05_Small_Scale_Experiment_16_campSD",
+          "DS05_Small_Scale_Experiment_17_campSD",
+          "DS05_Small_Scale_Experiment_18_campSD",
+          "DS05_Small_Scale_Experiment_23_campSD",
+          "DS05_Small_Scale_Experiment_24_campSD",
+          "DS05_Small_Scale_Experiment_2_campSD",
+          "DS05_Small_Scale_Experiment_31_campSD",
+          "DS05_Small_Scale_Experiment_32_campSD",
+          "DS05_Small_Scale_Experiment_33_campSD",
+          "DS05_Small_Scale_Experiment_34_campSD",
+          "DS05_Small_Scale_Experiment_36_campSD",
+          "DS05_Small_Scale_Experiment_37_campSD",
+          "DS05_Small_Scale_Experiment_38_campSD",
+          "DS05_Small_Scale_Experiment_40_campSD",
+          "DS05_Small_Scale_Experiment_42_campSD",
+          "DS05_Small_Scale_Experiment_47_campSD",
+          "DS05_Small_Scale_Experiment_4_campSD",
+          "DS05_Small_Scale_Experiment_6_campSD",
+          "DS05_Small_Scale_Experiment_7_campSD",
+          "DS05_Small_Scale_Experiment_8_campSD",
+          "DS05_Small_Scale_Experiment_9_campSD"
+        ],
+        "val": [
+          "DS05_Large_Scale_1_Experiment_18_campLD1",
+          "DS05_Large_Scale_1_Experiment_6_campLD1",
+          "DS05_Large_Scale_2_Experiment_11_campLD2",
+          "DS05_Large_Scale_2_Experiment_21_campLD2",
+          "DS05_Large_Scale_2_Experiment_2_campLD2",
+          "DS05_Large_Scale_3_Experiment_13_campLD3",
+          "DS05_Large_Scale_3_Experiment_14_campLD3",
+          "DS05_Large_Scale_3_Experiment_4_campLD3",
+          "DS05_Large_Scale_3_Experiment_5_campLD3",
+          "DS05_Small_Scale_Experiment_1_campSD",
+          "DS05_Small_Scale_Experiment_26_campSD",
+          "DS05_Small_Scale_Experiment_39_campSD",
+          "DS05_Small_Scale_Experiment_44_campSD"
+        ],
+        "test": [
+          "DS05_Large_Scale_1_Experiment_1_campLD1",
+          "DS05_Large_Scale_1_Experiment_8_campLD1",
+          "DS05_Large_Scale_2_Experiment_13_campLD2",
+          "DS05_Large_Scale_2_Experiment_22_campLD2",
+          "DS05_Large_Scale_2_Experiment_5_campLD2",
+          "DS05_Large_Scale_3_Experiment_15_campLD3",
+          "DS05_Large_Scale_3_Experiment_16_campLD3",
+          "DS05_Large_Scale_3_Experiment_6_campLD3",
+          "DS05_Large_Scale_3_Experiment_7_campLD3",
+          "DS05_Small_Scale_Experiment_22_campSD",
+          "DS05_Small_Scale_Experiment_29_campSD",
+          "DS05_Small_Scale_Experiment_41_campSD",
+          "DS05_Small_Scale_Experiment_45_campSD"
+        ]
+      },
+      "train_val_overlap": [],
+      "train_test_overlap": []
+    },
+    "DS14_skab_industrial_anomaly": {
+      "split_experiments": {
+        "train": [
+          "DS14_anomaly-free_anomaly-free",
+          "DS14_other_1",
+          "DS14_other_10",
+          "DS14_other_11",
+          "DS14_other_12",
+          "DS14_other_13",
+          "DS14_other_3",
+          "DS14_other_4",
+          "DS14_other_5",
+          "DS14_other_6",
+          "DS14_other_7",
+          "DS14_valve1_0",
+          "DS14_valve1_1",
+          "DS14_valve1_10",
+          "DS14_valve1_11",
+          "DS14_valve1_12",
+          "DS14_valve1_15",
+          "DS14_valve1_2",
+          "DS14_valve1_3",
+          "DS14_valve1_4",
+          "DS14_valve1_5",
+          "DS14_valve1_8",
+          "DS14_valve1_9",
+          "DS14_valve2_0",
+          "DS14_valve2_1",
+          "DS14_valve2_2"
+        ],
+        "val": [
+          "DS14_anomaly-free_anomaly-free",
+          "DS14_other_14",
+          "DS14_other_8",
+          "DS14_valve1_13",
+          "DS14_valve1_6",
+          "DS14_valve2_3"
+        ],
+        "test": [
+          "DS14_anomaly-free_anomaly-free",
+          "DS14_other_2",
+          "DS14_other_9",
+          "DS14_valve1_14",
+          "DS14_valve1_7"
+        ]
+      },
+      "train_val_overlap": [
+        "DS14_anomaly-free_anomaly-free"
+      ],
+      "train_test_overlap": [
+        "DS14_anomaly-free_anomaly-free"
+      ]
+    },
+    "DS15_pmsm_inverter_fault": {
+      "split_experiments": {
+        "train": [
+          "DS15_F0",
+          "DS15_F1",
+          "DS15_F2",
+          "DS15_F3",
+          "DS15_F4",
+          "DS15_F5",
+          "DS15_F8"
+        ],
+        "val": [
+          "DS15_F0",
+          "DS15_F6"
+        ],
+        "test": [
+          "DS15_F0",
+          "DS15_F7"
+        ]
+      },
+      "train_val_overlap": [
+        "DS15_F0"
+      ],
+      "train_test_overlap": [
+        "DS15_F0"
+      ]
+    }
+  },
+  "phase2_ds14": [
+    {
+      "dataset": "DS14_SKAB",
+      "config": "Raw_Pointwise_Default(0.0)",
+      "n": 5568,
+      "pos": 1589,
+      "tp": 790,
+      "fp": 1036,
+      "tn": 2943,
+      "fn": 799,
+      "precision": 0.4326,
+      "recall": 0.4972,
+      "f1": 0.4627,
+      "pr_auc": 0.4071,
+      "fpr": 0.2604,
+      "fa_per_hr": 669.83,
+      "f1_ci95": [
+        0.4416,
+        0.4823
+      ],
+      "pr_auc_ci95": [
+        0.3846,
+        0.4282
+      ],
+      "total_pos_events": 4,
+      "missed_events": 0,
+      "median_delay_s": 0.5
+    },
+    {
+      "dataset": "DS14_SKAB",
+      "config": "Val_Tuned_Pointwise",
+      "n": 5568,
+      "pos": 1589,
+      "tp": 1126,
+      "fp": 2012,
+      "tn": 1967,
+      "fn": 463,
+      "precision": 0.3588,
+      "recall": 0.7086,
+      "f1": 0.4764,
+      "pr_auc": 0.4071,
+      "fpr": 0.5057,
+      "fa_per_hr": 1300.86,
+      "f1_ci95": [
+        0.4595,
+        0.4925
+      ],
+      "pr_auc_ci95": [
+        0.3846,
+        0.4282
+      ],
+      "total_pos_events": 4,
+      "missed_events": 0,
+      "median_delay_s": 0.5
+    },
+    {
+      "dataset": "DS14_SKAB",
+      "config": "Val_Tuned+Smooth5s+Consec3",
+      "n": 5568,
+      "pos": 1589,
+      "tp": 1025,
+      "fp": 1874,
+      "tn": 2105,
+      "fn": 564,
+      "precision": 0.3536,
+      "recall": 0.6451,
+      "f1": 0.4568,
+      "pr_auc": 0.4071,
+      "fpr": 0.471,
+      "fa_per_hr": 1211.64,
+      "f1_ci95": [
+        0.4401,
+        0.4738
+      ],
+      "pr_auc_ci95": [
+        0.3846,
+        0.4282
+      ],
+      "total_pos_events": 4,
+      "missed_events": 0,
+      "median_delay_s": 1.5
+    },
+    {
+      "dataset": "DS14_SKAB",
+      "config": "Val_Tuned+Smooth10s+Consec5+Hyst+Cool30s",
+      "n": 5568,
+      "pos": 1589,
+      "tp": 869,
+      "fp": 1135,
+      "tn": 2844,
+      "fn": 720,
+      "precision": 0.4336,
+      "recall": 0.5469,
+      "f1": 0.4837,
+      "pr_auc": 0.4071,
+      "fpr": 0.2852,
+      "fa_per_hr": 733.84,
+      "f1_ci95": [
+        0.4641,
+        0.4993
+      ],
+      "pr_auc_ci95": [
+        0.3846,
+        0.4282
+      ],
+      "total_pos_events": 4,
+      "missed_events": 0,
+      "median_delay_s": 12.0
+    }
+  ],
+  "phase3_ds05": [
+    {
+      "model": "XGBoost_Instant_3f",
+      "mode": "Val_Tuned_Window",
+      "thr": 0.625,
+      "n": 1401,
+      "pos": 767,
+      "tp": 451,
+      "fp": 33,
+      "tn": 601,
+      "fn": 316,
+      "precision": 0.9318,
+      "recall": 0.588,
+      "f1": 0.721,
+      "pr_auc": 0.8742,
+      "fpr": 0.0521,
+      "fa_per_hr": 4.01,
+      "f1_ci95": [
+        0.6916,
+        0.7481
+      ],
+      "pr_auc_ci95": [
+        0.8517,
+        0.8956
+      ],
+      "missed_events": null,
+      "false_alarm_episodes": null
+    },
+    {
+      "model": "XGBoost_Instant_3f",
+      "mode": "Val_Tuned+Consec2+Cool3",
+      "thr": 0.625,
+      "n": 1401,
+      "pos": 767,
+      "tp": 406,
+      "fp": 19,
+      "tn": 615,
+      "fn": 361,
+      "precision": 0.9553,
+      "recall": 0.5293,
+      "f1": 0.6812,
+      "pr_auc": 0.8742,
+      "fpr": 0.03,
+      "fa_per_hr": 2.31,
+      "f1_ci95": [
+        0.652,
+        0.7111
+      ],
+      "pr_auc_ci95": [
+        0.8517,
+        0.8956
+      ],
+      "missed_events": 1,
+      "false_alarm_episodes": 3
+    },
+    {
+      "model": "XGBoost_WindowStats_12f",
+      "mode": "Val_Tuned_Window",
+      "thr": 0.85,
+      "n": 1401,
+      "pos": 767,
+      "tp": 273,
+      "fp": 28,
+      "tn": 606,
+      "fn": 494,
+      "precision": 0.907,
+      "recall": 0.3559,
+      "f1": 0.5112,
+      "pr_auc": 0.8745,
+      "fpr": 0.0442,
+      "fa_per_hr": 3.4,
+      "f1_ci95": [
+        0.4786,
+        0.5512
+      ],
+      "pr_auc_ci95": [
+        0.8499,
+        0.8953
+      ],
+      "missed_events": null,
+      "false_alarm_episodes": null
+    },
+    {
+      "model": "XGBoost_WindowStats_12f",
+      "mode": "Val_Tuned+Consec2+Cool3",
+      "thr": 0.85,
+      "n": 1401,
+      "pos": 767,
+      "tp": 244,
+      "fp": 13,
+      "tn": 621,
+      "fn": 523,
+      "precision": 0.9494,
+      "recall": 0.3181,
+      "f1": 0.4766,
+      "pr_auc": 0.8745,
+      "fpr": 0.0205,
+      "fa_per_hr": 1.58,
+      "f1_ci95": [
+        0.4425,
+        0.5171
+      ],
+      "pr_auc_ci95": [
+        0.8499,
+        0.8953
+      ],
+      "missed_events": 2,
+      "false_alarm_episodes": 5
+    },
+    {
+      "model": "PyTorch_GRU_Seq10",
+      "mode": "Val_Tuned_Window",
+      "thr": 0.35,
+      "n": 1401,
+      "pos": 767,
+      "tp": 375,
+      "fp": 37,
+      "tn": 597,
+      "fn": 392,
+      "precision": 0.9102,
+      "recall": 0.4889,
+      "f1": 0.6361,
+      "pr_auc": 0.8001,
+      "fpr": 0.0584,
+      "fa_per_hr": 4.49,
+      "f1_ci95": [
+        0.6019,
+        0.6684
+      ],
+      "pr_auc_ci95": [
+        0.7728,
+        0.8257
+      ],
+      "missed_events": null,
+      "false_alarm_episodes": null
+    },
+    {
+      "model": "PyTorch_GRU_Seq10",
+      "mode": "Val_Tuned+Consec2+Cool3",
+      "thr": 0.35,
+      "n": 1401,
+      "pos": 767,
+      "tp": 363,
+      "fp": 33,
+      "tn": 601,
+      "fn": 404,
+      "precision": 0.9167,
+      "recall": 0.4733,
+      "f1": 0.6242,
+      "pr_auc": 0.8001,
+      "fpr": 0.0521,
+      "fa_per_hr": 4.01,
+      "f1_ci95": [
+        0.5899,
+        0.6576
+      ],
+      "pr_auc_ci95": [
+        0.7728,
+        0.8257
+      ],
+      "missed_events": 0,
+      "false_alarm_episodes": 4
+    }
+  ],
+  "phase4_ds15": {
+    "split_class_distribution": {
+      "F0": {
+        "test": 645,
+        "train": 3006,
+        "val": 644
+      },
+      "F1": {
+        "test": 0,
+        "train": 692,
+        "val": 0
+      },
+      "F2": {
+        "test": 0,
+        "train": 1122,
+        "val": 0
+      },
+      "F3": {
+        "test": 0,
+        "train": 407,
+        "val": 0
+      },
+      "F4": {
+        "test": 0,
+        "train": 341,
+        "val": 0
+      },
+      "F5": {
+        "test": 0,
+        "train": 412,
+        "val": 0
+      },
+      "F6": {
+        "test": 0,
+        "train": 0,
+        "val": 854
+      },
+      "F7": {
+        "test": 1735,
+        "train": 0,
+        "val": 0
+      },
+      "F8": {
+        "test": 0,
+        "train": 1034,
+        "val": 0
+      }
+    },
+    "feature_importance": {
+      "temperature": 0.9038,
+      "current": 0.0256,
+      "voltage": 0.0236,
+      "power": 0.0469
+    },
+    "test_metrics": {
+      "n": 2380,
+      "pos": 1735,
+      "tp": 1735,
+      "fp": 82,
+      "tn": 563,
+      "fn": 0,
+      "precision": 0.9549,
+      "recall": 1.0,
+      "f1": 0.9769,
+      "pr_auc": 0.9994,
+      "fpr": 0.1271,
+      "fa_per_hr": 1240.34,
+      "f1_ci95": [
+        0.9719,
+        0.982
+      ],
+      "pr_auc_ci95": [
+        0.9981,
+        1.0
+      ]
+    },
+    "per_condition_test": {
+      "F0": {
+        "rows": 645,
+        "true_label": 0,
+        "accuracy": 0.8729
+      },
+      "F7": {
+        "rows": 1735,
+        "true_label": 1,
+        "accuracy": 1.0
+      }
+    }
+  }
+}

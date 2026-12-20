@@ -1,0 +1,21 @@
+dataset_id,rows,experiments,active_sensors,active_missing_pct,duplicate_records,normal_rows,fire_rows,nuisance_rows,equipment_fault_rows,anomaly_rows
+DS01_industrial_hall_fire,248502,34,"temperature, humidity, co, co2, hydrogen, voc, pm1, pm25, pm10",0.0,0,207298,27521,13683,0,0
+DS02_en54_distributed_fire,305304,8,"temperature, humidity, co, co2, hydrogen, voc, pm1, pm25, pm10",0.0,0,253327,38148,13829,0,0
+DS03_small_scale_fire,2900,32,"temperature, humidity, co, co2, hydrogen, voc, pm1, pm25, pm10",0.0,0,1219,1328,353,0,0
+DS04_indoor_lab_fire,11797,8,"temperature, humidity, co2, tvoc",0.0,1,2831,8966,0,0,0
+DS05_en5420_chemical_fire_nuisance,727138,98,"co, co2, voc",1.0803,0,0,401684,325454,0,0
+DS06_nist_tn1947_smoke_alarm,101173,90,"temperature, humidity, co, co2",4.4547,0,5387,41488,54298,0,0
+DS07_nist_fcd_nrc_cabinets,62349,30,"co, co2, power",0.0,0,7806,54543,0,0,0
+DS08_iot_smoke_detection,62630,4,"temperature, humidity, co2, hydrogen, tvoc, pm1, pm25, pressure",0.0,0,17873,44757,0,0,0
+DS09_sb112_fire_smoke_gas,44567,20,"co, methane, voc",55.0026,0,44475,27,0,0,65
+DS10_iot_indoor_air_quality,1500,1,"temperature, humidity, co2, voc, tvoc, pm25, voltage, pressure",0.0,0,1500,0,0,0,0
+DS11_uci_air_quality,9357,1,"temperature, humidity, co, voc",5.9442,0,9357,0,0,0,0
+DS12_uci_appliances_energy,19735,1,"temperature, humidity, power, pressure",0.0,0,19735,0,0,0,0
+DS13_uci_gas_sensor_drift_conc,13910,10,voc,0.0,6,0,0,5574,0,8336
+DS14_skab_industrial_anomaly,46806,35,"temperature, current, voltage, power, vibration, pressure",0.0,0,33739,0,0,13067,0
+DS15_pmsm_inverter_fault,10892,9,"temperature, current, voltage, power",0.0,0,4295,0,0,6597,0
+DS16_ball_bearing_vibration,21645,7,"temperature, vibration",0.0,0,3294,0,0,18351,0
+DS17_uci_ai4i_2020_maintenance,10000,3,"temperature, power",0.0,0,9661,0,0,339,0
+DS18_electrical_grid_faults,7861,6,"current, voltage",0.0,0,2365,0,0,5496,0
+DS19_lora_gas_leakage,305,2,"co, voc",33.4426,0,276,0,0,0,29
+DS20_resisto_fire_sensors,497749,4,"temperature, humidity, pressure",0.0,7526,496789,956,0,0,4

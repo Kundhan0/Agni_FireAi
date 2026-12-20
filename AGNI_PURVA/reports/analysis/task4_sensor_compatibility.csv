@@ -1,0 +1,21 @@
+dataset_id,source_units,temperature,humidity,co,co2,hydrogen,methane,voc,tvoc,pm1,pm25,pm10,current,voltage,power,vibration,pressure
+DS01_industrial_hall_fire,T:C; RH:%; CO/CO2/H2:ppm; PM05/10/25/40/100:ug/m3_or_cnt; VOC_RAW:arb,100.0%,100.0%,100.0%,100.0%,100.0%,-,100.0%,-,100.0%,100.0%,100.0%,-,-,-,-,-
+DS02_en54_distributed_fire,"T:C; RH:%; CO/CO2/H2:ppm; PM10=PM1.0,PM25=PM2.5,PM100=PM10; VOC_RAW:arb",100.0%,100.0%,100.0%,100.0%,100.0%,-,100.0%,-,100.0%,100.0%,100.0%,-,-,-,-,-
+DS03_small_scale_fire,Date:rel_s; T:C; RH:%; CO/CO2/H2:ppm; VOC:ppb/raw,100.0%,100.0%,100.0%,100.0%,100.0%,-,100.0%,-,100.0%,100.0%,100.0%,-,-,-,-,-
+DS04_indoor_lab_fire,T:C; RH:%; TVOC:ppb; eCO2:ppm; MQ139:raw,100.0%,100.0%,-,100.0%,-,-,-,100.0%,-,-,-,-,-,-,-,-
+DS05_en5420_chemical_fire_nuisance,Seconds:1Hz_rel; CO/CO2/PID:conditioned_sensor_V_or_norm; MOX:Ohms_norm,-,-,100.0%,95.7%,-,-,100.0%,-,-,-,-,-,-,-,-,-
+DS06_nist_tn1947_smoke_alarm,T:C; RH:%; CO:ppm; CO2:vol%->ppm; Obscuration:%/ft; MIC:pA,94.7%,94.7%,93.7%,94.7%,-,-,-,-,-,-,-,-,-,-,-,-
+DS07_nist_fcd_nrc_cabinets,Time:s; HRR:kW->W(thermal); CO/CO2:VolFr->ppm; HeatFlux:kW/m2; Ksmoke:1/m,-,-,100.0%,100.0%,-,-,-,-,-,-,-,-,-,100.0%,-,-
+DS08_iot_smoke_detection,T:C; RH:%; TVOC:ppb; eCO2:ppm; Raw_H2/Ethanol:raw; Pressure:hPa; PM:ug/m3,100.0%,100.0%,-,100.0%,100.0%,-,-,100.0%,100.0%,100.0%,-,-,-,-,-,100.0%
+DS09_sb112_fire_smoke_gas,cng_sensor:ppm (unlabeled baseline vs trigger; thresholded for indexing),-,-,19.9%,-,-,20.0%,40.1%,-,-,-,-,-,-,-,-,-
+DS10_iot_indoor_air_quality,T:C; RH:%; P:hPa; PM2.5:ug/m3; TVOC:ppb; eCO2:ppm; V:V,100.0%,100.0%,-,100.0%,-,-,100.0%,100.0%,-,100.0%,-,-,100.0%,-,-,100.0%
+DS11_uci_air_quality,CO(GT):mg/m3->ppm(*0.873); C6H6:ug/m3; T:C; RH:%; -200->NaN,96.1%,96.1%,82.0%,-,-,-,96.1%,-,-,-,-,-,-,-,-,-
+DS12_uci_appliances_energy,T1-9:C(mean); RH1-9:%(mean); Press:mmHg->hPa; Energy:Wh/10min->W,100.0%,100.0%,-,-,-,-,-,-,-,-,-,-,-,100.0%,-,100.0%
+DS13_uci_gas_sensor_drift_conc,conc:ppmv; sensor_array:MOX_steady_state_feature1,-,-,-,-,-,-,100.0%,-,-,-,-,-,-,-,-,-
+DS14_skab_industrial_anomaly,T:C; I:A; V:V; P:bar; Vib:g_RMS; Power:V*I(W),100.0%,-,-,-,-,-,-,-,-,-,-,100.0%,100.0%,100.0%,100.0%,100.0%
+DS15_pmsm_inverter_fault,Timestamp:s(10Hz); T1-3:C(max); IDC:A; VDC:V; Power_DC:W,100.0%,-,-,-,-,-,-,-,-,-,-,100.0%,100.0%,100.0%,-,-
+DS16_ball_bearing_vibration,T:C; a-RMS:m/s2_or_g(mean_3ch); V-RMS:m/s; 2min_interval,100.0%,-,-,-,-,-,-,-,-,-,-,-,-,-,100.0%,-
+DS17_uci_ai4i_2020_maintenance,ProcessTemp:K->C; Power:Torque*omega(W); [SYNTHETIC_DATASET],100.0%,-,-,-,-,-,-,-,-,-,-,-,-,100.0%,-,-
+DS18_electrical_grid_faults,Ia/b/c:A_rms_3ph; Va/b/c:pu_or_V_rms_3ph; [SIMULATED_MATLAB],-,-,-,-,-,-,-,-,-,-,-,100.0%,100.0%,-,-,-
+DS19_lora_gas_leakage,Resist:Ohm; IAQ:index_or_ppm,-,-,16.1%,-,-,-,83.9%,-,-,-,-,-,-,-,-,-
+DS20_resisto_fire_sensors,T:C; RH:%; P:Pa->hPa(/100),100.0%,100.0%,-,-,-,-,-,-,-,-,-,-,-,-,-,100.0%

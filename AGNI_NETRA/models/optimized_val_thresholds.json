@@ -1,0 +1,35 @@
+[
+  {
+    "model": "yolo_fire_smoke_v2",
+    "val_samples": 2461,
+    "val_positives": 1338,
+    "val_negatives": 1123,
+    "best_val_threshold": 0.2,
+    "val_image_f1": 0.9581,
+    "val_image_precision": 0.9673,
+    "val_image_recall": 0.9492,
+    "val_image_fpr": 0.0383
+  },
+  {
+    "model": "yolo_fire_only",
+    "val_samples": 2461,
+    "val_positives": 661,
+    "val_negatives": 1800,
+    "best_val_threshold": 0.15,
+    "val_image_f1": 0.9299,
+    "val_image_precision": 0.937,
+    "val_image_recall": 0.9228,
+    "val_image_fpr": 0.0228
+  },
+  {
+    "model": "yolo_smoke_only",
+    "val_samples": 2461,
+    "val_positives": 1204,
+    "val_negatives": 1257,
+    "best_val_threshold": 0.15,
+    "val_image_f1": 0.91,
+    "val_image_precision": 0.9007,
+    "val_image_recall": 0.9194,
+    "val_image_fpr": 0.0971
+  }
+]

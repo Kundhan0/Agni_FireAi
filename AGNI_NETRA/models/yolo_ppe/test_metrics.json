@@ -1,0 +1,21 @@
+{
+  "model_name": "yolo_ppe",
+  "weights": "/home/kundhan/Documents/data_FirePrediction/camera/models/yolo_ppe/weights/best.pt",
+  "epochs": 30,
+  "imgsz": 640,
+  "test_mAP50": 0.3576,
+  "test_mAP50_95": 0.1817,
+  "test_precision": 0.5947,
+  "test_recall": 0.361,
+  "per_class_ap50": {
+    "boots": 0.2476,
+    "gloves": 0.0534,
+    "hardhat": 0.8146,
+    "no_boots": 0.001,
+    "no_gloves": 0.161,
+    "no_hardhat": 0.1358,
+    "no_vest": 0.5086,
+    "person": 0.8539,
+    "vest": 0.442
+  }
+}

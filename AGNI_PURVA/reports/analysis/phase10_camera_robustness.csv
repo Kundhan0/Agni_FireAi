@@ -1,0 +1,5 @@
+scenario,input_quality,ood_flag,prediction
+Camera_Disconnected_Blank,CRITICAL_DEGRADED,True,UNKNOWN
+Frozen_Video_Frame,CRITICAL_DEGRADED,True,UNKNOWN
+Severe_Low_Light,CRITICAL_DEGRADED,True,UNKNOWN
+CAM09_Welding_Sparks_26imgs,GOOD,False,false_fire_on_0_of_26

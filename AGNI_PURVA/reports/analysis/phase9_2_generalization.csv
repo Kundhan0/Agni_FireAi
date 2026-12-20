@@ -1,0 +1,9 @@
+eval_type,experiment,n,pos,precision,recall,f1,pr_auc,roc_auc,fpr,fa_per_hr
+Leave-One-Facility-Out,CrossFacility_DS01_to_DS02,305304,38148,0.6746,0.5966,0.6332,0.6681,0.7311,0.0411,
+Leave-One-Facility-Out,CrossFacility_DS02_to_DS01,248502,27521,0.1394,0.9097,0.2417,0.6327,0.8211,0.6995,
+Leave-One-Facility-Out,CrossFacility_DS01_to_DS03_SmallChamber,2900,1328,0.365,0.2462,0.2941,0.4758,0.5139,0.362,
+Leave-One-Condition-Out,DS05_Holdout_Electrical_vs_Ethanol,15063,9131,0.7401,0.7138,0.7267,0.8168,0.7428,0.3859,
+Leave-One-Condition-Out,DS05_Holdout_PVC_vs_BoilingWater,10543,5038,0.7441,0.9065,0.8173,0.9245,0.8979,0.2854,
+Leave-One-Condition-Out,DS05_Holdout_Beechwood_vs_Cleaning,7191,3983,0.8451,0.6781,0.7525,0.8741,0.806,0.1543,
+Leave-One-Regime-Out,DS14_IF_Base_Test_Valve2,4312,1517,0.3748,0.2762,0.318,0.3626,0.509,0.2501,583.58
+Leave-One-Regime-Out,DS14_Supervised_XGB_OpCond_Test_Valve2,4312,1517,0.3458,0.5313,0.4189,0.3458,0.4936,0.5456,1273.19

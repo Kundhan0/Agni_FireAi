@@ -13,8 +13,10 @@ import numpy as np
 from PIL import Image
 from fastapi.testclient import TestClient
 
-sys.path.insert(0, "/home/kundhan/Documents/data_FirePrediction")
-from api.main import app
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+from backend.main import app
 
 
 class TestAgniMapE2E(unittest.TestCase):
@@ -38,9 +40,15 @@ class TestAgniMapE2E(unittest.TestCase):
         subsystems = {m["subsystem"] for m in mods.json()["models"]}
         self.assertEqual(subsystems, {"AGNI-PURVA", "AGNI-NETRA", "AGNI-FUSION", "AGNI-GUARD"})
 
-        dash = self.client.get("/")
-        self.assertEqual(dash.status_code, 200)
-        self.assertIn("AGNI MAP", dash.text)
+        dist_dir = REPO_ROOT / "frontend" / "dist"
+        if dist_dir.exists():
+            dash = self.client.get("/")
+            self.assertEqual(dash.status_code, 200)
+            self.assertIn("AGNI MAP", dash.text)
+        else:
+            health = self.client.get("/api/v1/health")
+            self.assertEqual(health.status_code, 200)
+            self.assertEqual(health.json()["service"], "agni-fire-ai")
 
     def test_prediction_never_represented_as_confirmed_fire(self):
         res = self.client.post(

@@ -51,15 +51,21 @@ class NetraService:
                     model_ids=[self.thermal_det.model_id], safety_state="CRITICAL_DEGRADED", health_status="CRITICAL_DEGRADED",
                 )
             else:
-                tres = self.thermal_det.predict(img, camera_id=camera_id)
-                anom = tres["prediction"] == "THERMAL_ANOMALY"
+                tres = self.thermal_det.detect(img, camera_id=camera_id, frame_id=frame_id)
+                anom = (
+                    tres.get("event_type") == "thermal_anomaly"
+                    or tres.get("class_name") == "thermal_hotspot_anomaly"
+                )
+                quality = str(tres.get("input_quality", "nominal")).upper()
+                health = "CRITICAL_DEGRADED" if "CRITICAL" in quality else ("DEGRADED" if tres.get("ood_flag") else "HEALTHY")
+                state = "CRITICAL_DEGRADED" if health == "CRITICAL_DEGRADED" else ("THERMAL_ANOMALY_OBSERVED" if anom else "NORMAL")
                 ev = UnifiedCameraEvent(
                     location_id=location_id, camera_id=camera_id, timestamp=ts, modality="thermal",
                     model_ids=[self.thermal_det.model_id],
-                    safety_state="THERMAL_ANOMALY_OBSERVED" if anom else "NORMAL",
-                    health_status="HEALTHY",
+                    safety_state=state,
+                    health_status=health,
                     thermal_anomaly=anom,
-                    max_confidence=tres["anomaly_probability"],
+                    max_confidence=float(tres.get("confidence", 0.0)),
                     detections=[tres],
                 )
         else:
